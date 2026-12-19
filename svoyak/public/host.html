@@ -345,6 +345,7 @@ function answerHtml(answer) {
 }
 
 function audioHtml(q) {
+  if (q.video && q.video.after && st.phase !== 'reveal') return '<span class="muted" style="font-size:13px">🎬 Видео мема можно будет включить после ответа.</span>';
   if (q.video) {
     const where = 'Играет у каждого игрока на телефоне' + (st.screens > 0 ? ' и на большом экране' : '') + (localSound() ? ' и на пульте' : '');
     return `<span class="label">Сколько секунд играть</span>

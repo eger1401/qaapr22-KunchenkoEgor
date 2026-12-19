@@ -8,6 +8,11 @@
     "title": "Случайный микс 18+"
   },
   {
+    "file": "memes_frames.json",
+    "title": "Мемы СНГ по кадру",
+    "mix": true
+  },
+  {
     "file": "sezon5_1.json",
     "title": "Сезон 5 — вопросы",
     "mix": true

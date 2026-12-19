@@ -39,8 +39,9 @@
           if (q.audio) q.audio = String(q.audio);
           if (q.melody) q.melody = String(q.melody);
           if (q.big) q.big = String(q.big);
+          if (q.imageFallback) q.imageFallback = String(q.imageFallback);
           if (q.secret) q.secret = String(q.secret); // видит только тот, кто нажал (задания «покажи/объясни/нарисуй»)
-          if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined };
+          if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined, after: !!q.video.after };
           else delete q.video;
         });
       });
@@ -400,7 +401,7 @@
         if (game.used[qKey(game.round, t, i)]) throw new Error('Вопрос уже сыгран');
         game.used[qKey(game.round, t, i)] = true;
         const [type, amt] = String(game.bonus[qKey(game.round, t, i)] || 'normal').split(':');
-        game.q = { t, i, theme: theme.name, price: q.price, text: q.text, answer: q.answer, type, image: q.image, audio: q.audio, melody: q.melody, bpm: q.bpm, big: q.big, video: q.video, secret: q.secret };
+        game.q = { t, i, theme: theme.name, price: q.price, text: q.text, answer: q.answer, type, image: q.image, audio: q.audio, melody: q.melody, bpm: q.bpm, big: q.big, video: q.video, secret: q.secret, imageFallback: q.imageFallback };
         if (amt) game.q.amount = Number(amt);
         if (CARDS.includes(type)) {
           // карточка-бонус (или дебаф) вместо вопроса
@@ -788,7 +789,7 @@
       };
 
       if (game.q) {
-        v.q = { t: game.q.t, i: game.q.i, theme: game.q.theme, price: game.q.price, type: game.q.type, text: game.q.text, image: game.q.image, audio: game.q.audio, melody: game.q.melody, bpm: game.q.bpm, big: game.q.big, video: game.q.video, amount: game.q.amount };
+        v.q = { t: game.q.t, i: game.q.i, theme: game.q.theme, price: game.q.price, type: game.q.type, text: game.q.text, image: game.q.image, audio: game.q.audio, melody: game.q.melody, bpm: game.q.bpm, big: game.q.big, video: game.q.video, amount: game.q.amount, imageFallback: game.q.imageFallback };
         v.media = game.media || null;
         Object.assign(v.q, points(game.q));
         if (game.q.type === 'auction') {

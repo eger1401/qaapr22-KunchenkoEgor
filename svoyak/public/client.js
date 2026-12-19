@@ -210,7 +210,7 @@ const S = (() => {
     if (!q) return '';
     return (q.big ? `<div class="q-big">${esc(q.big)}</div>` : '')
       + (q.image ? (q.imgReady === false ? '<p class="center"><b>Картинка загружается у всех… покажем одновременно</b></p>'
-        : mediaUrl(q.image) ? `<img class="q-img" src="${esc(mediaUrl(q.image))}" alt="">` : '<p class="muted center">Картинка загружается…</p>') : '');
+        : mediaUrl(q.image) ? `<img class="q-img" src="${esc(mediaUrl(q.image))}" alt=""${q.imageFallback ? ` onerror="this.onerror=null;this.src='${esc(q.imageFallback)}'"` : ''}>` : '<p class="muted center">Картинка загружается…</p>') : '');
   }
 
   // мелодия нотами: "E5/1 B4/.5 -/.5 …" (нота/длительность в долях, "-" — пауза)
@@ -282,7 +282,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '29 · обмен баллами';
+  const VERSION = '30 · мемы СНГ по кадру';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed

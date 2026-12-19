@@ -89,7 +89,7 @@ function syncMedia() {
       S.preloadImage(url, () => S.post({ role: 'player', id, type: 'imgLoaded', key }).catch(() => {}));
     }
   }
-  const hasVideo = q && q.video && (st.phase === 'question' || st.phase === 'reveal');
+  const hasVideo = q && q.video && (st.phase === 'reveal' || (st.phase === 'question' && !q.video.after));
   const box = $('#pVideoBox');
   if (!hasVideo) {
     if (!$('#pVideo').hidden) { S.stopVideo(); $('#pVideo').hidden = true; }

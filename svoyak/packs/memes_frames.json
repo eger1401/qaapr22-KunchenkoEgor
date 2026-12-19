@@ -1,0 +1,151 @@
+{
+  "title": "Мемы СНГ по кадру",
+  "fresh": true,
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "Мем по кадру",
+          "questions": [
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Это фиаско, братан»",
+              "image": "https://i.ytimg.com/vi/8-daMyeA8RE/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/8-daMyeA8RE/2.jpg",
+              "video": {
+                "id": "8-daMyeA8RE",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Вы кто такие? Я вас не звал, идите…»",
+              "image": "https://i.ytimg.com/vi/v7lqKB1Zzio/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/v7lqKB1Zzio/2.jpg",
+              "video": {
+                "id": "v7lqKB1Zzio",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Это мой гриб!»",
+              "image": "https://i.ytimg.com/vi/m9DR5QExtyY/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/m9DR5QExtyY/2.jpg",
+              "video": {
+                "id": "m9DR5QExtyY",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Ля, ты крыса!»",
+              "image": "https://i.ytimg.com/vi/RtX25mDbxzM/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/RtX25mDbxzM/2.jpg",
+              "video": {
+                "id": "RtX25mDbxzM",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Ватафак, мазафака, он яйцами п*зданулся»",
+              "image": "https://i.ytimg.com/vi/urJzYzX3mjc/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/urJzYzX3mjc/2.jpg",
+              "video": {
+                "id": "urJzYzX3mjc",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 500
+            }
+          ]
+        },
+        {
+          "name": "Мем по кадру 2",
+          "questions": [
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Ты кто такой? Давай, до свидания!»",
+              "image": "https://i.ytimg.com/vi/UFUtDdgEYwk/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/UFUtDdgEYwk/2.jpg",
+              "video": {
+                "id": "UFUtDdgEYwk",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Ты втираешь мне какую-то дичь!»",
+              "image": "https://i.ytimg.com/vi/GxzHBKk_RsE/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/GxzHBKk_RsE/2.jpg",
+              "video": {
+                "id": "GxzHBKk_RsE",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Я в своём познании настолько преисполнился…»",
+              "image": "https://i.ytimg.com/vi/aTGdTZQJTLM/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/aTGdTZQJTLM/2.jpg",
+              "video": {
+                "id": "aTGdTZQJTLM",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Трололо» (Эдуард Хиль)",
+              "image": "https://i.ytimg.com/vi/AeTew6QfgvI/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/AeTew6QfgvI/2.jpg",
+              "video": {
+                "id": "AeTew6QfgvI",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Обнял, приподнял, положил на пол»",
+              "image": "https://i.ytimg.com/vi/qOMmPqNRpn8/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/qOMmPqNRpn8/2.jpg",
+              "video": {
+                "id": "qOMmPqNRpn8",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 500
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

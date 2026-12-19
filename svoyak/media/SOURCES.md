@@ -19,3 +19,15 @@
 - https://commons.wikimedia.org/wiki/File:Okapi_(Okapia_johnstoni).jpg
 
 Видео и музыка играют из YouTube через встроенный плеер (официальные трейлеры и клипы), файлы не копируются.
+
+Кадры мемов — автоматические стоп-кадры YouTube (i.ytimg.com) из роликов:
+- https://www.youtube.com/watch?v=8-daMyeA8RE — ЭТО ФИАСКО БРАТАН! Instagram @shiba_stiv приколы смешные моменты мемы
+- https://www.youtube.com/watch?v=v7lqKB1Zzio — Мем  Вы кто такие Я вас не звал, идите най / без матов / Мемы / приколы / я вас не звал
+- https://www.youtube.com/watch?v=m9DR5QExtyY — Это мой гриб!! (оригинал)
+- https://www.youtube.com/watch?v=RtX25mDbxzM — Ля ты крыса
+- https://www.youtube.com/watch?v=urJzYzX3mjc — Ватафак Мазафака, он яйцами п*знулся
+- https://www.youtube.com/watch?v=UFUtDdgEYwk — Ты кто такой,давай до свидания!(Ti kto takoy,davay dosvidaniya!)
+- https://www.youtube.com/watch?v=GxzHBKk_RsE — Мем |  Ты втираешь мне какую-то дичь! Оригинал мема
+- https://www.youtube.com/watch?v=aTGdTZQJTLM — Мем | Я в своем познании настолько преисполнился.... Оригинал мема
+- https://www.youtube.com/watch?v=AeTew6QfgvI — Эдуард Хиль "Вокализ" (1976)
+- https://www.youtube.com/watch?v=qOMmPqNRpn8 — обнял, приподнял, положил на пол
