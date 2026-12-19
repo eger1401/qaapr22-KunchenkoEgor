@@ -23,6 +23,11 @@
     "mix": true
   },
   {
+    "file": "sezon4_18.json",
+    "title": "Сезон 4 — 18+",
+    "mix": true
+  },
+  {
     "file": "finals4.json",
     "title": "Финалы: сезон 4",
     "mix": true,
