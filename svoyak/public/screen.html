@@ -64,7 +64,9 @@ function syncAudio(st) {
   if (st.q && st.q.video && m && !first) {
     if (!m.playing) { S.stopVideo(); return; }
     $('#videoWrap').hidden = false;
-    S.playVideo($('#videoBox'), st.q.video, m.part, m.len, m.from);
+    const cover = st.phase === 'reveal' ? null : st.q.video.cover;
+    S.setVideoCover($('#videoBox'), cover);
+    S.playVideo($('#videoBox'), st.q.video, m.part, m.len, m.from).then(() => S.setVideoCover($('#videoBox'), cover));
     return;
   }
   if (!st.q || !(st.q.audio || st.q.melody) || !m || !m.playing || first) { audio.pause(); S.stopMelody(); return; }
@@ -89,6 +91,7 @@ if (S.ONLINE && !S.room()) {
   lastSt = st;
   syncAudio(st);
   if (!(st.q && st.q.video && (st.phase === 'question' || st.phase === 'reveal')) && !$('#videoWrap').hidden) { S.stopVideo(); $('#videoWrap').hidden = true; }
+  if (st.q && st.q.video && !$('#videoWrap').hidden) S.setVideoCover($('#videoBox'), st.phase === 'reveal' ? null : st.q.video.cover);
   if (st.phase !== 'question' && st.phase !== 'reveal') { if (!audio.paused) audio.pause(); S.stopMelody(); }
   $('#round').textContent = st.phase === 'lobby' ? '' : st.phase.startsWith('final') ? 'Финал' : st.board.name;
   $('#bar').innerHTML = st.players.map((p) => `<div class="pl${p.id === st.answering ? ' answering' : ''}${p.id === st.chooser && st.phase === 'board' ? ' chooser' : ''}">

@@ -8,6 +8,21 @@
     "title": "Случайный микс 18+"
   },
   {
+    "file": "sezon5_1.json",
+    "title": "Сезон 5 — вопросы",
+    "mix": true
+  },
+  {
+    "file": "sezon5_tasks.json",
+    "title": "Сезон 5 — задания",
+    "mix": true
+  },
+  {
+    "file": "sezon5_media.json",
+    "title": "Сезон 5 — фото, видео и звук",
+    "mix": true
+  },
+  {
     "file": "sezon4_1.json",
     "title": "Сезон 4 — вопросы 1",
     "mix": true

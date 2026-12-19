@@ -277,7 +277,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '26 · сезон 4 + 18+';
+  const VERSION = '27 · сезон 5: фото, видео, звук';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
@@ -323,6 +323,14 @@ const S = (() => {
       events: { onReady: (e) => e.target.loadVideoById(opts) },
     });
   }
+  // шторка поверх плеера: 'full' — закрыть всё (песни, звуки), 'top' — только название ролика
+  function setVideoCover(el, mode) {
+    let c = el.querySelector('.vcover');
+    if (!mode) { if (c) c.remove(); return; }
+    if (!c) { c = document.createElement('div'); el.appendChild(c); }
+    c.className = 'vcover ' + mode;
+    c.textContent = mode === 'full' ? '♪ Слушаем…' : '';
+  }
   function stopVideo() { try { if (ytPlayer && ytPlayer.stopVideo) ytPlayer.stopVideo(); } catch { /* нет плеера */ } }
   // ссылка YouTube -> { id, start }
   function parseYouTube(url) {
@@ -335,5 +343,5 @@ const S = (() => {
   // "1:23" или "83" -> секунды
   const toSec = (v) => { const p = String(v || '').trim().split(':').map(Number); return p.some(isNaN) ? 0 : p.reduce((a, x) => a * 60 + x, 0); };
 
-  return { cacheImage, onImage, isCard, playVideo, stopVideo, parseYouTube, toSec, finalGridHtml, VERSION, playMelody, stopMelody, SPECIAL, specialHtml, ONLINE, room, qrSvg, transport: () => transport, mediaUrl, imageHtml, connect, post, serverNow, esc, store, playerId, beep, vibrate, toast, nameOf, boardHtml, scoresHtml, ANSWER_MS };
+  return { setVideoCover, cacheImage, onImage, isCard, playVideo, stopVideo, parseYouTube, toSec, finalGridHtml, VERSION, playMelody, stopMelody, SPECIAL, specialHtml, ONLINE, room, qrSvg, transport: () => transport, mediaUrl, imageHtml, connect, post, serverNow, esc, store, playerId, beep, vibrate, toast, nameOf, boardHtml, scoresHtml, ANSWER_MS };
 })();

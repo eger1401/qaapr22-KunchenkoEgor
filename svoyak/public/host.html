@@ -250,6 +250,7 @@ function render() {
   syncAudio();
   const hasVideo = st.q && st.q.video && (st.phase === 'question' || st.phase === 'reveal');
   if (!hasVideo && !$('#videoCard').hidden) { S.stopVideo(); $('#videoCard').hidden = true; }
+  if (hasVideo && !$('#videoCard').hidden) S.setVideoCover($('#videoBox'), st.phase === 'reveal' ? null : st.q.video.cover);
   section('customList', JSON.stringify(st.custom || []), (st.custom || []).map((t) => `<div class="score-row"><span class="nm">${e(t.name)} · ${t.questions.length} вопр.${t.played ? ' · сыграна' : ''}</span><button class="btn small ghost" data-cedit="${e(t.name)}">Изменить</button><button class="btn small bad" data-cdel="${e(t.name)}">Удалить</button></div>`).join('') || '<span class="muted" style="font-size:14px">Своих тем пока нет</span>', (el) => {
     el.querySelectorAll('[data-cdel]').forEach((b) => b.onclick = () => {
       if (b.dataset.sure) act('customDelete', { name: b.dataset.cdel }); else { b.dataset.sure = '1'; b.textContent = 'Точно?'; }
@@ -514,7 +515,9 @@ function bindCtrl(el) {
     if (part === 'rest') videoStop = 0;
     if (st.screens > 0) { act('playMedia', { part, len, from }); return; }
     $('#videoCard').hidden = false;
-    S.playVideo($('#videoBox'), v, part, len, from); // прямо в нажатии — иначе iPhone не включит звук
+    const cover = st.phase === 'reveal' ? null : v.cover;
+    S.setVideoCover($('#videoBox'), cover);
+    S.playVideo($('#videoBox'), v, part, len, from).then(() => S.setVideoCover($('#videoBox'), cover)); // прямо в нажатии — иначе iPhone не включит звук
   });
   const ss = el.querySelector('[data-stake-set]');
   if (ss) ss.onclick = () => { const v = $('#stakeInput').value; if (v !== '') { $('#stakeInput').blur(); act('stake', { amount: Number(v) }); } };

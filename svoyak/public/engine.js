@@ -39,7 +39,7 @@
           if (q.audio) q.audio = String(q.audio);
           if (q.melody) q.melody = String(q.melody);
           if (q.big) q.big = String(q.big);
-          if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0 };
+          if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined };
           else delete q.video;
         });
       });

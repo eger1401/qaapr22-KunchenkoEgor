@@ -1,0 +1,420 @@
+{
+  "title": "Сезон 5 — фото, видео и звук",
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "Фото: где это?",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что за место? Иордания, город высечен в скале.",
+              "answer": "Петра",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Treasury%2C_Petra%2C_Jordan1.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Что за храм? Камбоджа.",
+              "answer": "Ангкор-Ват",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor_Wat_with_its_reflection_%28cropped%29.jpg?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Что за монастырь? Киев, вид с Днепра.",
+              "answer": "Киево-Печерская лавра",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyiv_Pechersk_Lavra_-_View_from_the_Dnieper_River.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Что за замок на скале у моря? Крым.",
+              "answer": "Ласточкино гнездо",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Crimea_South_Coast_04-14_img10_Gaspra_Swallows_Nest.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Что за место? Ровенская область, зелёная арка над рельсами.",
+              "answer": "Тоннель любви (Клевань)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green_Mile_Tunnel%2C_Rivne.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Фото: картина",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Кто написал эту картину?",
+              "answer": "Леонардо да Винчи («Мона Лиза»)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Как называется картина и кто автор?",
+              "answer": "«Звёздная ночь», Ван Гог",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Как называется эта картина Боттичелли?",
+              "answer": "«Рождение Венеры»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Японская гравюра. Как называется?",
+              "answer": "«Большая волна в Канагаве» (Хокусай)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Wave_off_Kanagawa2.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Как называется картина с медведями и кто автор?",
+              "answer": "«Утро в сосновом лесу», Шишкин",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shishkin%2C_Ivan_-_Morning_in_a_Pine_Forest.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Фото: кто это?",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Кто это? Король немого кино.",
+              "answer": "Чарли Чаплин",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie_Chaplin_in_unknown_year.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Кто этот учёный?",
+              "answer": "Альберт Эйнштейн",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert_Einstein_Head_cleaned.jpg?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Кто это?",
+              "answer": "Юрий Гагарин",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yuri_Gagarin_%281961%29_-_Restoration.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Что это за зверь? Он умеет отращивать потерянные лапы.",
+              "answer": "Аксолотль",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Axolotl_Ambystoma_mexicanum_Aquarium_Zoo_Berlin%2C_2007.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Что за зверь? Ближайший родственник жирафа.",
+              "answer": "Окапи",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Okapi_%28Okapia_johnstoni%29.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Видео: фильм по трейлеру",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Матрица»",
+              "video": {
+                "id": "vKQi3bBA1y8",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Аватар»",
+              "video": {
+                "id": "5PSNL1qE6VY",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Мстители: Финал»",
+              "video": {
+                "id": "TcMBFSGVi1c",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Интерстеллар»",
+              "video": {
+                "id": "2LqzF5WauAw",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Джокер» (2019)",
+              "video": {
+                "id": "zAGVQLHvwOY",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Второй раунд",
+      "themes": [
+        {
+          "name": "Видео: мультфильм по трейлеру",
+          "questions": [
+            {
+              "price": 200,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Шрек»",
+              "video": {
+                "id": "HobeWN9DnsY",
+                "start": 15,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Холодное сердце»",
+              "video": {
+                "id": "TbQm5doF_Uc",
+                "start": 15,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 600,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Зверополис»",
+              "video": {
+                "id": "zMvrGUb2J68",
+                "start": 15,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 800,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Как приручить дракона»",
+              "video": {
+                "id": "GfBHLVtbG6U",
+                "start": 15,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 1000,
+              "text": "Угадайте по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Тайна Коко»",
+              "video": {
+                "id": "Rvr68u6k5sI",
+                "start": 15,
+                "end": 0,
+                "cover": "top"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: мировой хит по вступлению",
+          "questions": [
+            {
+              "price": 200,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Survivor — «Eye of the Tiger»",
+              "video": {
+                "id": "btPJPFnesV4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "The White Stripes — «Seven Nation Army»",
+              "video": {
+                "id": "0J2QdDbelmY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 600,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Michael Jackson — «Billie Jean»",
+              "video": {
+                "id": "Zi_XLOBDo_Y",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 800,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "a-ha — «Take On Me»",
+              "video": {
+                "id": "djV11Xbc914",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 1000,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Eminem — «Lose Yourself»",
+              "video": {
+                "id": "xFYQQPAOz7Y",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хит СНГ по вступлению",
+          "questions": [
+            {
+              "price": 200,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Руки Вверх! — «Крошка моя»",
+              "video": {
+                "id": "tO91c8vbT7A",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Little Big — «Skibidi»",
+              "video": {
+                "id": "mDFBTdToRmw",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 600,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Мумий Тролль — «Утекай»",
+              "video": {
+                "id": "Ok1-XYV3k60",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 800,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Земфира — «Хочешь?»",
+              "video": {
+                "id": "xpJ_fYyAeYk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 1000,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Сплин — «Выхода нет»",
+              "video": {
+                "id": "SDTD4pL0mLc",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Звуки из прошлого",
+          "questions": [
+            {
+              "price": 200,
+              "text": "Что это за звук? Ведущий: нажмите «1 с» или «3 с».",
+              "answer": "Звонок старой Nokia",
+              "video": {
+                "id": "pe1ZXh5_wk4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Что это за звук? Ведущий: нажмите «1 с» или «3 с».",
+              "answer": "Запуск Windows XP",
+              "video": {
+                "id": "7nQ2oiVqKHw",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 600,
+              "text": "Что это за звук? Ведущий: нажмите «1 с» или «3 с».",
+              "answer": "Звонок в Skype",
+              "video": {
+                "id": "tsUyjzRIU9w",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 800,
+              "text": "Что это за звук? Ведущий: нажмите «1 с» или «3 с».",
+              "answer": "Сообщение в ICQ («о-оу»)",
+              "video": {
+                "id": "LZk6z0xY7rE",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 1000,
+              "text": "Что это за звук? Ведущий: нажмите «1 с» или «3 с».",
+              "answer": "Модем подключается к интернету",
+              "video": {
+                "id": "gsNaR6FRuO0",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
