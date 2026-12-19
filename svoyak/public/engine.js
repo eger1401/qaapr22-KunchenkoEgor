@@ -53,13 +53,13 @@
   // особые вопросы: cat — кот в мешке (передать другому), norisk — без риска (×2, без минуса),
   // auction — ставка выбравшего, plusminus — плюс на минус (жмут все, ошибка не отнимает очки)
   // gift — «попроси баллы у ведущего», approx — «отвечай приблизительно»
-  const TYPES = ['normal', 'cat', 'norisk', 'auction', 'plusminus', 'gift', 'approx', 'plus', 'luck', 'annul', 'minus', 'tax'];
+  const TYPES = ['normal', 'cat', 'norisk', 'auction', 'plusminus', 'gift', 'approx', 'plus', 'luck', 'annul', 'minus', 'tax', 'swap'];
   // мелкие бонусы: plus — первый нажавший получает +N, luck — выбравший получает +N просто так
   // мелкие: plus, luck — приятные; minus, tax — дебафы (тоже прячутся под «Бонус»)
   const SMALL_POOL = ['plus', 'luck', 'minus', 'tax'];
   const SMALL_AMOUNTS = [50, 100, 150, 200, 300];
-  const BONUS_POOL = ['gift', 'approx', 'norisk', 'annul', 'cat'];
-  const BONUS_LABELS = { cat: 'кот в мешке', norisk: 'без риска', auction: 'ставка', plusminus: 'плюс на минус', gift: 'попроси баллы', approx: 'отвечай приблизительно', plus: 'быстрые баллы', luck: 'удача', annul: 'аннуляция', minus: 'минус баллы', tax: 'налог' };
+  const BONUS_POOL = ['gift', 'approx', 'norisk', 'annul', 'cat', 'swap'];
+  const BONUS_LABELS = { cat: 'кот в мешке', norisk: 'без риска', auction: 'ставка', plusminus: 'плюс на минус', gift: 'попроси баллы', approx: 'отвечай приблизительно', plus: 'быстрые баллы', luck: 'удача', annul: 'аннуляция', minus: 'минус баллы', tax: 'налог', swap: 'обмен баллами' };
 
   // бонусы выпадают на случайные вопросы: в каждом раунде каждый вид хотя бы раз
   // бонусы: 1–2 на раунд, виды не повторяются между раундами (пока хватает видов)
@@ -183,7 +183,7 @@
   const FALSE_START_MS = 1000;
   const BUZZ_WINDOW = 450; // мс: сколько ждём других нажатий после первого
   const IMG_WAIT_MS = 7000; // дольше картинку не ждём — показываем тем, у кого загрузилась
-  const CARDS = ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax'];
+  const CARDS = ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax', 'swap'];
 
   // hooks: isOnline(id), screens(), urls(), packs(), loadPackFile(file)
   function createEngine({ game: saved, pack, pin, hooks }) {
@@ -201,6 +201,20 @@
       const fresh = new Set((game.imagesPending || []).filter((p) => Date.now() - p.at < 10 * 60000).map((p) => p.id));
       game.imagesPending = (game.imagesPending || []).filter((p) => fresh.has(p.id));
       for (const id of Object.keys(game.images)) if (!used.has(id) && !fresh.has(id)) delete game.images[id];
+    }
+
+    function doSwap(target) {
+      if (game.phase !== 'question' || !game.q || game.q.type !== 'swap' || !game.q.swapper) throw new Error('Сейчас нет обмена');
+      const a = game.players[game.q.swapper];
+      const b = game.players[target];
+      if (!a || !b || target === game.q.swapper) throw new Error('Выберите другого игрока');
+      const sa = a.score;
+      const sb = b.score;
+      a.score = sb;
+      b.score = sa;
+      game.q.answer = `${a.name} ⇄ ${b.name}: ${sa} ↔ ${sb}`;
+      game.phase = 'reveal';
+      log(`Обмен баллами: ${game.q.answer}`);
     }
 
     function showImage() {
@@ -244,6 +258,11 @@
         game.q.answer = `${p.name}: ${before} → ${p.score}`;
         game.phase = 'reveal';
         log(`Плюс на минус: ${p.name} ${before} → ${p.score}`);
+        return;
+      }
+      if (game.q.type === 'swap') {
+        game.q.swapper = id; // нажавший выбирает, с кем поменяться счётом
+        log(`Обмен баллами: выбирает ${p.name}`);
         return;
       }
       if (game.q.type === 'annul') {
@@ -393,6 +412,7 @@
             annul: 'Аннуляция! Кто первым нажмёт — его счёт станет 0.',
             minus: `Дебаф! Кто первым нажмёт — потеряет ${amt}.`,
             tax: `Налог! Кто первым нажмёт — отдаст ${amt} тому, у кого меньше всех.`,
+            swap: 'Обмен баллами! Кто первым нажмёт — поменяется счётом с любым игроком.',
           }[type];
           Object.assign(game.q, { text, answer: '', image: undefined, audio: undefined, melody: undefined, big: undefined, video: undefined });
         }
@@ -424,6 +444,9 @@
           } else game.q.answer = 'Удача досталась никому';
           game.phase = 'reveal';
         }
+      },
+      swapWith({ target }) {
+        doSwap(target);
       },
       showImageNow() {
         showImage();
@@ -673,6 +696,10 @@
       },
       // нажатия собираются BUZZ_WINDOW мс, побеждает самая быстрая реакция (rt — мс с момента,
       // как кнопка загорелась у игрока), чтобы медленный интернет не мешал
+      swapWith(id, { target }) {
+        if (!game.q || game.q.swapper !== id) throw new Error('Выбирает другой игрок');
+        doSwap(target);
+      },
       imgLoaded(id, { key }) {
         if (!game.q || game.q.imgReady || key !== game.q.imgKey) return;
         if (!game.q.loaded.includes(id)) game.q.loaded.push(id);
@@ -682,6 +709,7 @@
         if (!game.players[id]) throw new Error('Сначала войдите в игру');
         if (game.phase !== 'question' || game.answering || game.q.type === 'cat' || game.q.type === 'luck') return { ignored: true };
         if (game.q.type === 'auction' && game.q.staker) return { ignored: true };
+        if (game.q.type === 'swap' && game.q.swapper) return { ignored: true };
         if (game.wrong.includes(id)) return { ignored: true };
         const now = Date.now();
         if (!game.buzzOpen) {
@@ -780,7 +808,8 @@
           else v.q.secretHidden = true;
         }
         // бонус скрыт от игроков, пока кто-нибудь не нажмёт кнопку (или ведущий не передаст вопрос)
-        const opened = !!game.answering || game.phase === 'reveal' || game.wrong.length > 0;
+        const opened = !!game.answering || game.phase === 'reveal' || game.wrong.length > 0 || !!game.q.swapper;
+        if (game.q.swapper) v.q.swapper = game.q.swapper;
         v.q.bonusOpened = opened;
         // кот в мешке: все знают, что вопрос передают, но сам вопрос виден только после передачи
         const catHidden = game.q.type === 'cat' && !game.answering && game.phase === 'question';

@@ -425,6 +425,10 @@ function ctrlHtml() {
           </div>`;
       }
       const assignList = (big) => `<div class="assign">${st.players.map((p) => `<button class="btn${big ? '' : ' small'}${p.id === st.chooser ? ' ghost' : ''}" data-assign="${e(p.id)}">${e(p.name)}${p.id === st.chooser ? ' (выбирал)' : ''}</button>`).join('')}</div>`;
+      if (q.type === 'swap' && q.swapper) {
+        return h + `<div class="status"><b>${nm(q.swapper)}</b> выбирает на телефоне, с кем поменяться счётом. Или выберите за него:</div>
+          <div class="assign">${st.players.filter((p) => p.id !== q.swapper).map((p) => `<button class="btn" data-swapto="${e(p.id)}">${e(p.name)} (${p.score})</button>`).join('')}</div>`;
+      }
       if (q.type === 'auction' && q.staker) {
         const r = q.stakeRange;
         return h + `<div class="status">Ставку делает <b>${nm(q.staker)}</b> — от ${r.min} до ${r.max}. Ждём с телефона игрока или введите сами:</div>
@@ -511,6 +515,7 @@ function bindRestart(el) {
 
 function bindCtrl(el) {
   bindRestart(el);
+  el.querySelectorAll('[data-swapto]').forEach((b) => b.onclick = () => act('swapWith', { target: b.dataset.swapto }));
   const ls = el.querySelector('#localSnd');
   if (ls) ls.onchange = () => { S.store('svoyak.localSnd', ls.checked ? '1' : '0'); for (const k in keys) delete keys[k]; render(); };
   el.querySelectorAll('[data-video]').forEach((b) => b.onclick = () => {

@@ -272,6 +272,7 @@ const S = (() => {
     plus: { label: 'Быстрые баллы', rule: 'Кто первым нажмёт — получает баллы.' },
     annul: { label: 'Аннуляция', rule: 'Кто первым нажал — его счёт обнуляется.' },
     minus: { label: 'Минус баллы', rule: 'Дебаф: кто первым нажал — теряет баллы.' },
+    swap: { label: 'Обмен баллами', rule: 'Кто первым нажал — меняется счётом с любым игроком на выбор.' },
     tax: { label: 'Налог', rule: 'Дебаф: кто первым нажал — отдаёт баллы тому, у кого меньше всех.' },
     luck: { label: 'Удача', rule: 'Выбравший получает баллы просто так.' },
     approx: { label: 'Отвечай приблизительно', rule: 'Кто первым нажмёт — отвечает. Засчитывается и примерный ответ.' },
@@ -281,7 +282,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '28 · звук у каждого, фото одновременно, дебафы';
+  const VERSION = '29 · обмен баллами';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
@@ -290,7 +291,7 @@ const S = (() => {
   }
 
   // карточки-бонусы вместо вопроса (у них нет «Ответ:»)
-  const isCard = (type) => ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax'].includes(type);
+  const isCard = (type) => ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax', 'swap'].includes(type);
 
   // ---- клипы YouTube: играют с секунды start до end, потом можно досмотреть ----
   let ytReady = null;

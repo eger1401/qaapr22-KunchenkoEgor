@@ -237,6 +237,13 @@ function mainHtml(me, f, myFinal) {
       if (st.phase === 'reveal') {
         return head + body + `<div class="answer">${S.isCard(q.type) ? '' : 'Ответ: '}<b>${e(q.answer)}</b></div>`;
       }
+      if (q.type === 'swap' && q.swapper) {
+        if (q.swapper === id) {
+          return head + body + `<p class="center"><b>С кем поменяться счётом?</b></p>
+            <div class="scores">${st.players.filter((p) => p.id !== id).map((p) => `<button class="btn" data-swap="${e(p.id)}">${e(p.name)} — ${p.score}</button>`).join('')}</div>`;
+        }
+        return head + body + `<p class="big-msg">${e(S.nameOf(st, q.swapper))} выбирает, с кем поменяться счётом…</p>`;
+      }
       if (q.type === 'auction' && !q.stake) {
         if (q.staker === id) {
           const r = q.stakeRange;
@@ -320,6 +327,10 @@ function bindMain() {
     bf.addEventListener('submit', (e) => { e.preventDefault(); sendBet($('#betInput').value); });
     $('#allIn').addEventListener('click', () => sendBet(st.players.find((p) => p.id === id).score));
   }
+  document.querySelectorAll('#main [data-swap]').forEach((b) => b.addEventListener('click', async () => {
+    try { await S.post({ role: 'player', id, type: 'swapWith', target: b.dataset.swap }); }
+    catch (err) { S.toast(err.message); }
+  }));
   document.querySelectorAll('#main [data-rmfinal]').forEach((b) => b.addEventListener('click', async () => {
     try { await S.post({ role: 'player', id, type: 'removeFinal', index: Number(b.dataset.rmfinal) }); }
     catch (err) { S.toast(err.message); }

@@ -133,6 +133,7 @@ function stage(st) {
         ${q.type === 'auction' ? `<div class="q-meta">${q.stake ? 'Ставка: <span class="price">' + q.stake + '</span>' : (q.staker ? e(S.nameOf(st, q.staker)) + ' делает ставку…' : '')}</div>` : ''}
         <div class="big-q">${e(q.text)}</div>${S.imageHtml(q)}${q.secret ? `<div class="ans">${e(q.secret)}</div>` : ''}`;
       if (st.phase === 'reveal') return h + `<div class="ans">${e(q.answer)}</div>`;
+      if (q.swapper) return h + `<div class="who">${e(S.nameOf(st, q.swapper))}</div><div class="q-meta">выбирает, с кем поменяться счётом…</div>`;
       if (st.answering) return h + `<div class="who">${e(S.nameOf(st, st.answering))}</div>`;
       if (st.buzzOpen) return h + '<div class="open-ind">Жмите!</div>';
       return h;
