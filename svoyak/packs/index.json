@@ -8,6 +8,16 @@
     "title": "Случайный микс 18+"
   },
   {
+    "file": "sezon6_18.json",
+    "title": "Сезон 6 — 18+ фото и бренды",
+    "mix": true
+  },
+  {
+    "file": "sezon6_places.json",
+    "title": "Сезон 6 — фото: Украина и Дананг",
+    "mix": true
+  },
+  {
     "file": "memes_frames.json",
     "title": "Мемы СНГ по кадру",
     "mix": true

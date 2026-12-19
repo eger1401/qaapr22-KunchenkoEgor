@@ -1,0 +1,81 @@
+{
+  "title": "Сезон 6 — фото: Украина и Дананг",
+  "fresh": true,
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "Фото: угадай место в Украине",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что за памятник? Киев, над Днепром.",
+              "answer": "Родина-мать (Монумент «Родина-мать зовёт»)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyiv_-_Motherland_monument_and_Patona_bridge.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Что за знаменитая лестница и в каком городе?",
+              "answer": "Потёмкинская лестница, Одесса",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Potemkin_stairs%2C_Odessa.jpg?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Что за площадь и в каком городе?",
+              "answer": "Площадь Рынок, Львов",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lvov%2C_Rynok%2C_v%C3%BDchodn%C3%AD_strana.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Что за крепость? Город на реке Смотрич.",
+              "answer": "Каменец-Подольская крепость",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/68-104-9007_Kamianets-Podilskyi_Fortress_RB_18_2.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Что за гора? Самая высокая в Украине.",
+              "answer": "Говерла",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoverla1.JPG?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Фото: угадай место в Дананге",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что за мост? Его держат две огромные каменные руки.",
+              "answer": "Золотой мост (Cầu Vàng), Ба На Хиллс",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Bridge_at_Ba_Na_Hills_20250718.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Чья это голова и что за мост? По выходным она плюётся огнём и водой.",
+              "answer": "Мост Дракона (Cầu Rồng)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Da_Nang_-_Dragon_Bridge.jpg?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Кто эта огромная белая статуя на полуострове Шонча?",
+              "answer": "Леди Будда (богиня Гуаньинь), пагода Линьынг",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lady_Buddha_Da_Nang_5.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Что за пляж? Главный городской пляж Дананга.",
+              "answer": "Пляж Ми Кхе (My Khe)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/My_Khe_Beach_Danang_Coastline.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Пять скал с пещерами и храмами. Как называются эти горы?",
+              "answer": "Мраморные горы (Нгу Хань Шон)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buddhist_temple_complex_on_the_Thuy_Son%2C_Da_Nang_Marble_Mountains_%282024%29_-_img_02.jpg?width=960"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

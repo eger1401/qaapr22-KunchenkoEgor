@@ -31,3 +31,20 @@
 - https://www.youtube.com/watch?v=aTGdTZQJTLM — Мем | Я в своем познании настолько преисполнился.... Оригинал мема
 - https://www.youtube.com/watch?v=AeTew6QfgvI — Эдуард Хиль "Вокализ" (1976)
 - https://www.youtube.com/watch?v=qOMmPqNRpn8 — обнял, приподнял, положил на пол
+
+Сезон 6 (`sezon6_18.json`, `sezon6_places.json`) — фото с Wikimedia Commons (страницы файлов с лицензией):
+- https://commons.wikimedia.org/wiki/File:Vibratoren_bunt_DSCF7424.jpg
+- https://commons.wikimedia.org/wiki/File:Flogger_02.JPG
+- https://commons.wikimedia.org/wiki/File:Buttplug.png
+- https://commons.wikimedia.org/wiki/File:Cockring.jpg
+- https://commons.wikimedia.org/wiki/File:Hitachi-magic-wand.jpg
+- https://commons.wikimedia.org/wiki/File:Kyiv_-_Motherland_monument_and_Patona_bridge.jpg
+- https://commons.wikimedia.org/wiki/File:Potemkin_stairs%2C_Odessa.jpg
+- https://commons.wikimedia.org/wiki/File:Lvov%2C_Rynok%2C_v%C3%BDchodn%C3%AD_strana.jpg
+- https://commons.wikimedia.org/wiki/File:68-104-9007_Kamianets-Podilskyi_Fortress_RB_18_2.jpg
+- https://commons.wikimedia.org/wiki/File:Hoverla1.JPG
+- https://commons.wikimedia.org/wiki/File:Golden_Bridge_at_Ba_Na_Hills_20250718.jpg
+- https://commons.wikimedia.org/wiki/File:Da_Nang_-_Dragon_Bridge.jpg
+- https://commons.wikimedia.org/wiki/File:Lady_Buddha_Da_Nang_5.jpg
+- https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg
+- https://commons.wikimedia.org/wiki/File:Buddhist_temple_complex_on_the_Thuy_Son%2C_Da_Nang_Marble_Mountains_%282024%29_-_img_02.jpg

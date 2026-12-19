@@ -1,0 +1,77 @@
+{
+  "title": "Сезон 6 — 18+ фото и бренды",
+  "fresh": true,
+  "adult": true,
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "18+: Что за игрушка и для чего?",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что это за штука из секс-шопа и для чего она?",
+              "answer": "Вибратор — для стимуляции",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vibratoren_bunt_DSCF7424.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Как называется эта плётка с кучей хвостов и для чего она?",
+              "answer": "Флоггер — для лёгкой порки в БДСМ",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Flogger_02.JPG?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Что это и куда это вставляют?",
+              "answer": "Анальная пробка",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buttplug.png?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Это не браслет. Что это и зачем?",
+              "answer": "Эрекционное кольцо — надевают на член, чтобы эрекция держалась дольше",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cockring.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "Официально это «массажёр для спины». Как называется легенда и для чего её покупают на самом деле?",
+              "answer": "Hitachi Magic Wand — вибромассажёр, на деле вибратор",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hitachi-magic-wand.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "18+: Угадай бренд презерватива",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Самый известный бренд. Название — из слов Durability, Reliability, Excellence.",
+              "answer": "Durex"
+            },
+            {
+              "price": 200,
+              "text": "Американский бренд, назван в честь древнего города, который взяли хитростью с деревянным конём.",
+              "answer": "Trojan"
+            },
+            {
+              "price": 300,
+              "text": "Бренды Okamoto и Sagami делают самые тонкие презервативы — 0,01 мм. Из какой они страны?",
+              "answer": "Япония"
+            },
+            {
+              "price": 400,
+              "text": "Как называется женский презерватив?",
+              "answer": "Фемидом"
+            },
+            {
+              "price": 500,
+              "text": "Из какого материала делают презервативы для тех, у кого аллергия на латекс? Назовите один.",
+              "answer": "Полиуретан (или полиизопрен)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
