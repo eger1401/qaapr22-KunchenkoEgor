@@ -51,6 +51,10 @@
         <span class="sc" id="myScore">0</span>
       </div>
       <div id="main" class="card"></div>
+      <div id="pVideo" class="card" hidden>
+        <div id="pVideoBox" class="video-box"></div>
+        <span class="muted" style="font-size:13px">Звук играет на вашем телефоне — ведущий включает его для всех.</span>
+      </div>
       <div class="card">
         <span class="label">Счёт</span>
         <div id="scores"></div>
@@ -70,6 +74,45 @@ let prevAnswering = null;
 let openKey = null;
 let openAt = 0;
 let pressed = false;
+let imgSentKey = null;
+let videoKey = null;
+let mediaNonce; // undefined до первого состояния
+
+// картинка — сначала загружаем у себя и сообщаем ведущему; видео/звук — свой плеер на каждом телефоне
+function syncMedia() {
+  const q = st.q;
+  if (q && q.image && q.imgReady === false && q.imgKey && q.imgKey !== imgSentKey) {
+    const url = S.mediaUrl(q.image);
+    if (url) {
+      const key = q.imgKey;
+      imgSentKey = key;
+      S.preloadImage(url, () => S.post({ role: 'player', id, type: 'imgLoaded', key }).catch(() => {}));
+    }
+  }
+  const hasVideo = q && q.video && (st.phase === 'question' || st.phase === 'reveal');
+  const box = $('#pVideoBox');
+  if (!hasVideo) {
+    if (!$('#pVideo').hidden) { S.stopVideo(); $('#pVideo').hidden = true; }
+    videoKey = null;
+    return;
+  }
+  $('#pVideo').hidden = false;
+  const vk = q.video.id + ':' + q.t + ':' + q.i;
+  if (vk !== videoKey) { videoKey = vk; S.prepareVideo(box, q.video); }
+  const cover = st.phase === 'reveal' ? null : (!S.videoUnlocked() ? 'unlock' : q.video.cover);
+  S.setVideoCover(box, cover);
+  const m = st.media;
+  const nonce = m ? m.nonce : null;
+  if (nonce !== mediaNonce) {
+    const first = mediaNonce === undefined;
+    mediaNonce = nonce;
+    if (!first && m) {
+      if (!m.playing) S.stopVideo();
+      else S.playVideo(box, q.video, m.part, m.len, m.from).then(() => S.setVideoCover(box, st.phase === 'reveal' ? null : q.video.cover));
+    }
+  }
+}
+S.onVideoUnlock(() => { if (st && st.q && st.q.video) S.setVideoCover($('#pVideoBox'), st.phase === 'reveal' ? null : st.q.video.cover); });
 
 const $ = (s) => document.querySelector(s);
 
@@ -157,6 +200,7 @@ function render() {
   if (st.phase === 'question' && st.buzzOpen && st.buzzOpenedAt !== openKey) { openKey = st.buzzOpenedAt; openAt = performance.now(); pressed = false; }
   if (!st.buzzOpen || st.answering) pressed = false;
 
+  syncMedia();
   const f = st.final;
   const myFinal = f && f.players.find((p) => p.id === id);
   const key = JSON.stringify([pressed, st.finalSelect, st.phase, st.board.index, st.board.themes.map((t) => t.cells.map((c) => c.used)), st.q, st.buzzOpen, st.buzzOpenedAt,
@@ -165,7 +209,7 @@ function render() {
   if (key === lastKey) return;
   // не стираем текст, который игрок набирает
   const typing = document.activeElement && document.activeElement.matches('#main input, #main textarea');
-  if (typing && lastKey && JSON.parse(lastKey)[0] === st.phase) return;
+  if (typing && lastKey && JSON.parse(lastKey)[2] === st.phase) return;
   lastKey = key;
   $('#main').innerHTML = mainHtml(me, f, myFinal);
   bindMain();
@@ -186,7 +230,10 @@ function mainHtml(me, f, myFinal) {
       const q = st.q;
       let head = `<div class="q-head"><span class="label">${e(q.theme)}</span><span class="price">${q.price}</span></div>`;
       head += S.specialHtml(q);
-      let body = `<div class="q-text">${e(q.text)}</div>${S.imageHtml(q)}${q.video ? '<p class="center" style="margin:0"><b>🎬 Смотрите видео на экране</b></p>' : ''}`;
+      let body = `<div class="q-text">${e(q.text)}</div>${S.imageHtml(q)}`;
+      if (q.secret && st.phase !== 'reveal') body += `<div class="answer">🤫 Только для вас: <b>${e(q.secret)}</b></div>`;
+      else if (q.secret) body += `<div class="answer">Задание было: <b>${e(q.secret)}</b></div>`;
+      else if (q.secretHidden) body += `<p class="center" style="margin:0"><b>${st.answering ? 'Угадывайте, что показывает ' + e(S.nameOf(st, st.answering)) + '!' : 'Кто первым нажмёт — увидит задание на своём телефоне.'}</b></p>`;
       if (st.phase === 'reveal') {
         return head + body + `<div class="answer">${S.isCard(q.type) ? '' : 'Ответ: '}<b>${e(q.answer)}</b></div>`;
       }

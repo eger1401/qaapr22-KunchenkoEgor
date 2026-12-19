@@ -131,7 +131,7 @@ function stage(st) {
       let h = `<div class="q-meta"><span class="muted">${e(q.theme)}</span><span class="price">${q.price}</span></div>
         ${q.type !== 'normal' ? `<div style="display:flex;justify-content:center">${S.specialHtml(q)}</div>` : ''}
         ${q.type === 'auction' ? `<div class="q-meta">${q.stake ? 'Ставка: <span class="price">' + q.stake + '</span>' : (q.staker ? e(S.nameOf(st, q.staker)) + ' делает ставку…' : '')}</div>` : ''}
-        <div class="big-q">${e(q.text)}</div>${S.imageHtml(q)}`;
+        <div class="big-q">${e(q.text)}</div>${S.imageHtml(q)}${q.secret ? `<div class="ans">${e(q.secret)}</div>` : ''}`;
       if (st.phase === 'reveal') return h + `<div class="ans">${e(q.answer)}</div>`;
       if (st.answering) return h + `<div class="who">${e(S.nameOf(st, st.answering))}</div>`;
       if (st.buzzOpen) return h + '<div class="open-ind">Жмите!</div>';

@@ -160,6 +160,8 @@ const keys = {};
 let prevAnswering = null;
 let cast = S.store('svoyak.cast') === '1';
 let videoStop = 0; // где остановился клип — для «Продолжить»
+// звук на пульте: при трансляции — да, иначе по галочке
+const localSound = () => cast || S.store('svoyak.localSnd') === '1';
 const audio = new Audio();
 let lastMediaNonce; // undefined до первого состояния
 
@@ -344,7 +346,7 @@ function answerHtml(answer) {
 
 function audioHtml(q) {
   if (q.video) {
-    const where = st.screens > 0 ? 'Играет на большом экране' : 'Играет на этом телефоне (при трансляции — на ТВ)';
+    const where = 'Играет у каждого игрока на телефоне' + (st.screens > 0 ? ' и на большом экране' : '') + (localSound() ? ' и на пульте' : '');
     return `<span class="label">Сколько секунд играть</span>
       <div class="row">${[1, 3, 5, 10, 20].map((n) => `<button class="btn small gold" data-video="clip" data-len="${n}">${n} с</button>`).join('')}</div>
       <div class="row">
@@ -352,7 +354,8 @@ function audioHtml(q) {
         <button class="btn small" data-video="rest">▶ Продолжить</button>
         <button class="btn small ghost" data-video="stop">■ Стоп</button>
       </div>
-      <span class="muted" style="font-size:13px">${where}. Играет с ${q.video.start || 0} с. «Продолжить» — с места, где остановилось.</span>`;
+      <label class="row" style="gap:8px;font-size:14px"><input type="checkbox" id="localSnd" ${localSound() ? 'checked' : ''} style="width:auto"> Звук и на пульте (включено при трансляции)</label>
+      <span class="muted" style="font-size:13px">${where}. С ${q.video.start || 0} с. Игрокам нужно один раз нажать на плеер у себя, чтобы iPhone пустил звук.</span>`;
   }
   if (!q.audio && !q.melody) return '';
   const where = st.screens > 0 ? 'играет на большом экране' : 'играет на этом телефоне';
@@ -397,7 +400,10 @@ function ctrlHtml() {
       let h = `<div class="q-head"><span class="label">${e(q.theme)}</span><span class="price">${q.price}</span></div>
         ${bonusHtml(q)}
         <div class="q-text">${e(hostText(q))}</div>
-        ${catHiddenOnTv(q) ? '' : S.imageHtml(q)}${audioHtml(q)}
+        ${catHiddenOnTv(q) || (cast && q.image && q.imgReady === false) ? '' : S.imageHtml(Object.assign({}, q, { imgReady: true }))}${audioHtml(q)}
+        ${q.image && q.imgReady === false ? `<div class="status">Картинка загружается у игроков: ${q.imgLoaded || 0} из ${st.players.filter((p) => p.online).length}. Покажем всем сразу.</div>
+          <button class="btn small wide" data-act="showImageNow">Показать всем сейчас</button>` : ''}
+        ${q.secret ? (cast && st.phase !== 'reveal' ? `<button class="btn ghost wide peek" type="button" data-peek="${e(q.secret)}">Секрет задания — держите, чтобы увидеть</button>` : `<div class="answer">Секрет задания (видит только выполняющий): <b>${e(q.secret)}</b></div>`) : ''}
         ${st.phase === 'reveal' ? `<div class="answer">${S.isCard(q.type) ? '' : 'Ответ: '}<b>${e(q.answer)}</b></div>` : (S.isCard(q.type) ? '' : answerHtml(q.answer))}`;
       if (st.phase === 'reveal') return h + '<button class="btn gold wide" data-act="toBoard">К табло</button>';
       if (st.answering) {
@@ -505,6 +511,8 @@ function bindRestart(el) {
 
 function bindCtrl(el) {
   bindRestart(el);
+  const ls = el.querySelector('#localSnd');
+  if (ls) ls.onchange = () => { S.store('svoyak.localSnd', ls.checked ? '1' : '0'); for (const k in keys) delete keys[k]; render(); };
   el.querySelectorAll('[data-video]').forEach((b) => b.onclick = () => {
     const part = b.dataset.video;
     if (part === 'stop') { S.stopVideo(); act('stopMedia'); return; }
@@ -513,7 +521,8 @@ function bindCtrl(el) {
     const from = videoStop || v.end || v.start || 0;
     if (part === 'clip') videoStop = len ? (v.start || 0) + len : v.end || 0;
     if (part === 'rest') videoStop = 0;
-    if (st.screens > 0) { act('playMedia', { part, len, from }); return; }
+    act('playMedia', { part, len, from }); // играет у всех игроков (и на большом экране)
+    if (!localSound()) return;
     $('#videoCard').hidden = false;
     const cover = st.phase === 'reveal' ? null : v.cover;
     S.setVideoCover($('#videoBox'), cover);

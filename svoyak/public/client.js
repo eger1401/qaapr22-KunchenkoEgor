@@ -209,7 +209,8 @@ const S = (() => {
   function imageHtml(q) {
     if (!q) return '';
     return (q.big ? `<div class="q-big">${esc(q.big)}</div>` : '')
-      + (q.image ? (mediaUrl(q.image) ? `<img class="q-img" src="${esc(mediaUrl(q.image))}" alt="">` : '<p class="muted center">Картинка загружается…</p>') : '');
+      + (q.image ? (q.imgReady === false ? '<p class="center"><b>Картинка загружается у всех… покажем одновременно</b></p>'
+        : mediaUrl(q.image) ? `<img class="q-img" src="${esc(mediaUrl(q.image))}" alt="">` : '<p class="muted center">Картинка загружается…</p>') : '');
   }
 
   // мелодия нотами: "E5/1 B4/.5 -/.5 …" (нота/длительность в долях, "-" — пауза)
@@ -269,6 +270,9 @@ const S = (() => {
     bonus: { label: 'Бонус', rule: 'Какой — узнаете, когда кто-то нажмёт кнопку.' },
     gift: { label: 'Попроси баллы', rule: 'Кто первым нажмёт — просит у ведущего баллы. Сколько дать, решает ведущий.' },
     plus: { label: 'Быстрые баллы', rule: 'Кто первым нажмёт — получает баллы.' },
+    annul: { label: 'Аннуляция', rule: 'Кто первым нажал — его счёт обнуляется.' },
+    minus: { label: 'Минус баллы', rule: 'Дебаф: кто первым нажал — теряет баллы.' },
+    tax: { label: 'Налог', rule: 'Дебаф: кто первым нажал — отдаёт баллы тому, у кого меньше всех.' },
     luck: { label: 'Удача', rule: 'Выбравший получает баллы просто так.' },
     approx: { label: 'Отвечай приблизительно', rule: 'Кто первым нажмёт — отвечает. Засчитывается и примерный ответ.' },
   };
@@ -277,7 +281,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '27 · сезон 5: фото, видео, звук';
+  const VERSION = '28 · звук у каждого, фото одновременно, дебафы';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
@@ -286,7 +290,7 @@ const S = (() => {
   }
 
   // карточки-бонусы вместо вопроса (у них нет «Ответ:»)
-  const isCard = (type) => ['gift', 'plusminus', 'plus', 'luck'].includes(type);
+  const isCard = (type) => ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax'].includes(type);
 
   // ---- клипы YouTube: играют с секунды start до end, потом можно досмотреть ----
   let ytReady = null;
@@ -303,6 +307,38 @@ const S = (() => {
     }
     return ytReady;
   }
+  // Плеер один на страницу. Играет только по команде ведущего; первое нажатие игрока на сам плеер
+  // «разблокирует» звук на iPhone — это воспроизведение сразу ставим на паузу.
+  let ytAllow = false;
+  let ytUnlocked = false;
+  const unlockListeners = [];
+  const onVideoUnlock = (f) => unlockListeners.push(f);
+  function createPlayer(el, onReady) {
+    el.innerHTML = '<div id="ytPlayerBox"></div>';
+    ytHost = el;
+    ytPlayer = new window.YT.Player('ytPlayerBox', {
+      width: '100%', height: '100%',
+      playerVars: { playsinline: 1, rel: 0, controls: 1 },
+      events: {
+        onReady: (e) => onReady(e.target),
+        onStateChange: (e) => {
+          if (e.data === 1 && !ytAllow) { // играет без команды ведущего — это разблокировка
+            e.target.pauseVideo();
+            if (!ytUnlocked) { ytUnlocked = true; unlockListeners.forEach((f) => f()); }
+          }
+          if (e.data === 1 && ytAllow && !ytUnlocked) { ytUnlocked = true; unlockListeners.forEach((f) => f()); }
+          if (e.data === 0 || e.data === 2) ytAllow = false;
+        },
+      },
+    });
+  }
+  // подготовить плеер к вопросу, ничего не играя
+  async function prepareVideo(el, video) {
+    await loadYT();
+    if (!window.YT || !window.YT.Player) return;
+    if (ytPlayer && ytHost === el && ytPlayer.cueVideoById) { ytAllow = false; ytPlayer.cueVideoById({ videoId: video.id, startSeconds: video.start || 0 }); return; }
+    createPlayer(el, (p) => p.cueVideoById({ videoId: video.id, startSeconds: video.start || 0 }));
+  }
   // part: 'clip' — с начала (len секунд или до end), 'rest' — продолжить с from
   async function playVideo(el, video, part, len, from) {
     const start = video.start || 0;
@@ -312,26 +348,22 @@ const S = (() => {
       const end = len ? start + Number(len) : video.end;
       opts = { videoId: video.id, startSeconds: start, ...(end ? { endSeconds: end } : {}) };
     }
+    ytAllow = true;
     if (ytPlayer && ytHost === el && ytPlayer.loadVideoById) { ytPlayer.loadVideoById(opts); return; }
     await loadYT();
     if (!window.YT || !window.YT.Player) { toast('YouTube не загрузился'); return; }
-    el.innerHTML = '<div id="ytPlayerBox"></div>';
-    ytHost = el;
-    ytPlayer = new window.YT.Player('ytPlayerBox', {
-      width: '100%', height: '100%',
-      playerVars: { playsinline: 1, rel: 0, controls: 1 },
-      events: { onReady: (e) => e.target.loadVideoById(opts) },
-    });
+    createPlayer(el, (p) => { ytAllow = true; p.loadVideoById(opts); });
   }
+  const videoUnlocked = () => ytUnlocked;
   // шторка поверх плеера: 'full' — закрыть всё (песни, звуки), 'top' — только название ролика
   function setVideoCover(el, mode) {
     let c = el.querySelector('.vcover');
     if (!mode) { if (c) c.remove(); return; }
     if (!c) { c = document.createElement('div'); el.appendChild(c); }
     c.className = 'vcover ' + mode;
-    c.textContent = mode === 'full' ? '♪ Слушаем…' : '';
+    c.textContent = mode === 'full' ? '♪ Слушаем…' : mode === 'unlock' ? '👆 Нажмите сюда один раз, чтобы слышать звук' : '';
   }
-  function stopVideo() { try { if (ytPlayer && ytPlayer.stopVideo) ytPlayer.stopVideo(); } catch { /* нет плеера */ } }
+  function stopVideo() { ytAllow = false; try { if (ytPlayer && ytPlayer.pauseVideo) ytPlayer.pauseVideo(); } catch { /* нет плеера */ } }
   // ссылка YouTube -> { id, start }
   function parseYouTube(url) {
     const s = String(url || '').trim();
@@ -343,5 +375,16 @@ const S = (() => {
   // "1:23" или "83" -> секунды
   const toSec = (v) => { const p = String(v || '').trim().split(':').map(Number); return p.some(isNaN) ? 0 : p.reduce((a, x) => a * 60 + x, 0); };
 
-  return { setVideoCover, cacheImage, onImage, isCard, playVideo, stopVideo, parseYouTube, toSec, finalGridHtml, VERSION, playMelody, stopMelody, SPECIAL, specialHtml, ONLINE, room, qrSvg, transport: () => transport, mediaUrl, imageHtml, connect, post, serverNow, esc, store, playerId, beep, vibrate, toast, nameOf, boardHtml, scoresHtml, ANSWER_MS };
+  // заранее загрузить картинку и сообщить, когда готово (или не получилось)
+  const preloaded = new Set();
+  function preloadImage(url, done) {
+    if (!url) return;
+    if (preloaded.has(url)) { done(); return; }
+    const img = new Image();
+    img.onload = () => { preloaded.add(url); done(); };
+    img.onerror = () => done();
+    img.src = url;
+  }
+
+  return { preloadImage, prepareVideo, onVideoUnlock, videoUnlocked, setVideoCover, cacheImage, onImage, isCard, playVideo, stopVideo, parseYouTube, toSec, finalGridHtml, VERSION, playMelody, stopMelody, SPECIAL, specialHtml, ONLINE, room, qrSvg, transport: () => transport, mediaUrl, imageHtml, connect, post, serverNow, esc, store, playerId, beep, vibrate, toast, nameOf, boardHtml, scoresHtml, ANSWER_MS };
 })();

@@ -39,6 +39,7 @@
           if (q.audio) q.audio = String(q.audio);
           if (q.melody) q.melody = String(q.melody);
           if (q.big) q.big = String(q.big);
+          if (q.secret) q.secret = String(q.secret); // видит только тот, кто нажал (задания «покажи/объясни/нарисуй»)
           if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined };
           else delete q.video;
         });
@@ -52,12 +53,13 @@
   // особые вопросы: cat — кот в мешке (передать другому), norisk — без риска (×2, без минуса),
   // auction — ставка выбравшего, plusminus — плюс на минус (жмут все, ошибка не отнимает очки)
   // gift — «попроси баллы у ведущего», approx — «отвечай приблизительно»
-  const TYPES = ['normal', 'cat', 'norisk', 'auction', 'plusminus', 'gift', 'approx', 'plus', 'luck'];
+  const TYPES = ['normal', 'cat', 'norisk', 'auction', 'plusminus', 'gift', 'approx', 'plus', 'luck', 'annul', 'minus', 'tax'];
   // мелкие бонусы: plus — первый нажавший получает +N, luck — выбравший получает +N просто так
-  const SMALL_POOL = ['plus', 'luck'];
+  // мелкие: plus, luck — приятные; minus, tax — дебафы (тоже прячутся под «Бонус»)
+  const SMALL_POOL = ['plus', 'luck', 'minus', 'tax'];
   const SMALL_AMOUNTS = [50, 100, 150, 200, 300];
-  const BONUS_POOL = ['gift', 'approx', 'norisk', 'plusminus', 'cat'];
-  const BONUS_LABELS = { cat: 'кот в мешке', norisk: 'без риска', auction: 'ставка', plusminus: 'плюс на минус', gift: 'попроси баллы', approx: 'отвечай приблизительно', plus: 'быстрые баллы', luck: 'удача' };
+  const BONUS_POOL = ['gift', 'approx', 'norisk', 'annul', 'cat'];
+  const BONUS_LABELS = { cat: 'кот в мешке', norisk: 'без риска', auction: 'ставка', plusminus: 'плюс на минус', gift: 'попроси баллы', approx: 'отвечай приблизительно', plus: 'быстрые баллы', luck: 'удача', annul: 'аннуляция', minus: 'минус баллы', tax: 'налог' };
 
   // бонусы выпадают на случайные вопросы: в каждом раунде каждый вид хотя бы раз
   // бонусы: 1–2 на раунд, виды не повторяются между раундами (пока хватает видов)
@@ -111,7 +113,7 @@
       if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult, task: !!p.tasks, fresh: !!p.fresh }); // одинаковые названия считаем одной темой
     })));
     const used = new Set(history);
-    const qKeyOf = (q) => 'q:' + String(q.text).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '').slice(0, 60);
+    const qKeyOf = (q) => 'q:' + String(q.text + (q.secret || '')).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '').slice(0, 90);
     const names = new Set(); // в одной игре — без одинаковых названий тем
     const qs = new Set(); // и без одинаковых вопросов
     const chosen = [];
@@ -180,6 +182,8 @@
   }
   const FALSE_START_MS = 1000;
   const BUZZ_WINDOW = 450; // мс: сколько ждём других нажатий после первого
+  const IMG_WAIT_MS = 7000; // дольше картинку не ждём — показываем тем, у кого загрузилась
+  const CARDS = ['gift', 'plusminus', 'plus', 'luck', 'annul', 'minus', 'tax'];
 
   // hooks: isOnline(id), screens(), urls(), packs(), loadPackFile(file)
   function createEngine({ game: saved, pack, pin, hooks }) {
@@ -197,6 +201,22 @@
       const fresh = new Set((game.imagesPending || []).filter((p) => Date.now() - p.at < 10 * 60000).map((p) => p.id));
       game.imagesPending = (game.imagesPending || []).filter((p) => fresh.has(p.id));
       for (const id of Object.keys(game.images)) if (!used.has(id) && !fresh.has(id)) delete game.images[id];
+    }
+
+    function showImage() {
+      if (!game.q || game.q.imgReady) return;
+      game.q.imgReady = true;
+      if (game.phase === 'question' && !game.answering) {
+        game.buzzOpen = true;
+        game.buzzOpenedAt = Date.now();
+        pendingBuzz = null;
+      }
+    }
+    // все игроки в сети загрузили картинку?
+    function checkImageLoaded() {
+      if (!game.q || game.q.imgReady) return;
+      const online = game.order.filter((id) => game.players[id] && hooks.isOnline(id));
+      if (online.every((id) => game.q.loaded.includes(id))) showImage();
     }
 
     function resolveBuzz() {
@@ -224,6 +244,32 @@
         game.q.answer = `${p.name}: ${before} → ${p.score}`;
         game.phase = 'reveal';
         log(`Плюс на минус: ${p.name} ${before} → ${p.score}`);
+        return;
+      }
+      if (game.q.type === 'annul') {
+        const before = p.score;
+        p.score = 0;
+        game.q.answer = `${p.name}: ${before} → 0`;
+        game.phase = 'reveal';
+        log(`Аннуляция: ${p.name} ${before} → 0`);
+        return;
+      }
+      if (game.q.type === 'minus') {
+        p.score -= game.q.amount || 100;
+        game.q.answer = `${p.name} теряет ${game.q.amount || 100}`;
+        game.phase = 'reveal';
+        log(`Минус баллы: ${p.name} −${game.q.amount || 100}`);
+        return;
+      }
+      if (game.q.type === 'tax') {
+        const amt = game.q.amount || 100;
+        const others = game.order.filter((pid) => pid !== id && game.players[pid]);
+        const poor = others.length ? others.reduce((a, b) => (game.players[b].score < game.players[a].score ? b : a)) : null;
+        p.score -= amt;
+        if (poor) game.players[poor].score += amt;
+        game.q.answer = poor ? `${p.name} отдаёт ${amt} → ${game.players[poor].name}` : `${p.name} платит налог ${amt}`;
+        game.phase = 'reveal';
+        log(`Налог: ${game.q.answer}`);
         return;
       }
       if (game.q.type === 'plus') {
@@ -335,15 +381,18 @@
         if (game.used[qKey(game.round, t, i)]) throw new Error('Вопрос уже сыгран');
         game.used[qKey(game.round, t, i)] = true;
         const [type, amt] = String(game.bonus[qKey(game.round, t, i)] || 'normal').split(':');
-        game.q = { t, i, theme: theme.name, price: q.price, text: q.text, answer: q.answer, type, image: q.image, audio: q.audio, melody: q.melody, bpm: q.bpm, big: q.big, video: q.video };
+        game.q = { t, i, theme: theme.name, price: q.price, text: q.text, answer: q.answer, type, image: q.image, audio: q.audio, melody: q.melody, bpm: q.bpm, big: q.big, video: q.video, secret: q.secret };
         if (amt) game.q.amount = Number(amt);
-        if (type === 'gift' || type === 'plusminus' || type === 'plus' || type === 'luck') {
-          // карточка-бонус вместо вопроса
+        if (CARDS.includes(type)) {
+          // карточка-бонус (или дебаф) вместо вопроса
           const text = {
             gift: 'Бонус! Жми кнопку быстрее всех.',
             plusminus: 'Бонус! Кто первым нажмёт кнопку — у того счёт поменяет знак.',
             plus: `Бонус! Кто первым нажмёт кнопку — получит +${amt}.`,
             luck: 'Удача!',
+            annul: 'Аннуляция! Кто первым нажмёт — его счёт станет 0.',
+            minus: `Дебаф! Кто первым нажмёт — потеряет ${amt}.`,
+            tax: `Налог! Кто первым нажмёт — отдаст ${amt} тому, у кого меньше всех.`,
           }[type];
           Object.assign(game.q, { text, answer: '', image: undefined, audio: undefined, melody: undefined, big: undefined, video: undefined });
         }
@@ -355,6 +404,15 @@
         game.buzzOpen = type !== 'cat' && type !== 'luck';
         game.buzzOpenedAt = Date.now();
         pendingBuzz = null;
+        // картинка: сначала все телефоны её загружают, потом показываем всем сразу и открываем кнопку
+        if (game.q.image && type !== 'cat') {
+          game.q.imgReady = false;
+          game.q.loaded = [];
+          game.buzzOpen = false;
+          const key = game.q.t + ':' + game.q.i + ':' + game.round;
+          game.q.imgKey = key;
+          setTimeout(() => { if (game.q && game.q.imgKey === key && !game.q.imgReady) { showImage(); changed(); } }, IMG_WAIT_MS);
+        }
         if (type === 'auction') { game.q.stake = null; game.q.staker = null; }
         log(`${theme.name} за ${q.price}${BONUS_LABELS[type] ? ' — ' + BONUS_LABELS[type] : ''}`);
         if (type === 'luck') {
@@ -366,6 +424,9 @@
           } else game.q.answer = 'Удача досталась никому';
           game.phase = 'reveal';
         }
+      },
+      showImageNow() {
+        showImage();
       },
       openBuzz() {
         if (game.phase !== 'question' || game.answering) return;
@@ -612,6 +673,11 @@
       },
       // нажатия собираются BUZZ_WINDOW мс, побеждает самая быстрая реакция (rt — мс с момента,
       // как кнопка загорелась у игрока), чтобы медленный интернет не мешал
+      imgLoaded(id, { key }) {
+        if (!game.q || game.q.imgReady || key !== game.q.imgKey) return;
+        if (!game.q.loaded.includes(id)) game.q.loaded.push(id);
+        checkImageLoaded();
+      },
       buzz(id, { rt } = {}) {
         if (!game.players[id]) throw new Error('Сначала войдите в игру');
         if (game.phase !== 'question' || game.answering || game.q.type === 'cat' || game.q.type === 'luck') return { ignored: true };
@@ -703,6 +769,16 @@
           if (game.q.staker) v.q.stakeRange = stakeRange(game.q.staker);
         }
         if (isHost || game.phase === 'reveal') v.q.answer = game.q.answer;
+        if (game.q.image) {
+          v.q.imgKey = game.q.imgKey;
+          v.q.imgReady = game.q.imgReady !== false;
+          if (isHost) v.q.imgLoaded = (game.q.loaded || []).length;
+        }
+        // секрет задания: видят ведущий и тот, кто выполняет; после ответа — все
+        if (game.q.secret) {
+          if (isHost || id === game.answering || game.phase === 'reveal') v.q.secret = game.q.secret;
+          else v.q.secretHidden = true;
+        }
         // бонус скрыт от игроков, пока кто-нибудь не нажмёт кнопку (или ведущий не передаст вопрос)
         const opened = !!game.answering || game.phase === 'reveal' || game.wrong.length > 0;
         v.q.bonusOpened = opened;
@@ -716,7 +792,7 @@
         }
         if (!isHost && game.q.type !== 'normal' && game.q.type !== 'cat' && !opened) {
           v.q.type = 'bonus';
-          if (['gift', 'plusminus', 'plus'].includes(game.q.type)) v.q.text = 'Бонус! Жми кнопку быстрее всех.';
+          if (CARDS.includes(game.q.type)) v.q.text = 'Бонус! Жми кнопку быстрее всех.';
           delete v.q.amount;
           delete v.q.win;
           delete v.q.lose;

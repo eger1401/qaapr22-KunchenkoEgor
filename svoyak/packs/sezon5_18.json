@@ -1,0 +1,132 @@
+{
+  "title": "Сезон 5 — 18+ видео и музыка",
+  "fresh": true,
+  "adult": true,
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "18+: Фильм по трейлеру",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Угадайте фильм 18+ по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Красотка»",
+              "video": {
+                "id": "2EBAVoN8L_U",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Угадайте фильм 18+ по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Грязные танцы»",
+              "video": {
+                "id": "0rzsa_KEoKs",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Угадайте фильм 18+ по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Супер Майк»",
+              "video": {
+                "id": "Dd0XPRo4LZQ",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте фильм 18+ по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Пятьдесят оттенков серого»",
+              "video": {
+                "id": "SfZWFDs0LxA",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Угадайте фильм 18+ по отрывку трейлера. Ведущий: начните с 1–3 секунд.",
+              "answer": "«Основной инстинкт»",
+              "video": {
+                "id": "Jh6JwQ8XPK0",
+                "start": 20,
+                "end": 0,
+                "cover": "top"
+              }
+            }
+          ]
+        },
+        {
+          "name": "18+: Горячий хит по вступлению",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Угадайте горячий хит по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Tom Jones — «Sexbomb»",
+              "video": {
+                "id": "WZ32gSLNHfA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Угадайте горячий хит по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Shakira — «Hips Don't Lie»",
+              "video": {
+                "id": "DUT5rEU6pqM",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Угадайте горячий хит по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Britney Spears — «Toxic»",
+              "video": {
+                "id": "LOZuxwVk7TU",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте горячий хит по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "The Pussycat Dolls — «Buttons»",
+              "video": {
+                "id": "VCLxJd1d84s",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Угадайте горячий хит по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Christina Aguilera, Lil' Kim, Mya, P!nk — «Lady Marmalade»",
+              "video": {
+                "id": "RQa7SvVCdZk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
