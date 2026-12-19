@@ -97,7 +97,7 @@ function syncMedia() {
     return;
   }
   $('#pVideo').hidden = false;
-  const vk = q.video.id + ':' + q.t + ':' + q.i;
+  const vk = (q.video.id || q.video.src) + ':' + q.t + ':' + q.i;
   if (vk !== videoKey) { videoKey = vk; S.prepareVideo(box, q.video); }
   const cover = st.phase === 'reveal' ? null : (!S.videoUnlocked() ? 'unlock' : q.video.cover);
   S.setVideoCover(box, cover);

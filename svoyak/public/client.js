@@ -282,7 +282,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '31 · 18+ фото, Украина и Дананг';
+  const VERSION = '32 · простить ошибку, свои видео-мемы';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
@@ -314,7 +314,34 @@ const S = (() => {
   let ytUnlocked = false;
   const unlockListeners = [];
   const onVideoUnlock = (f) => unlockListeners.push(f);
+  // свой файл (video.src из media/) — обычный <video>, правила те же: играет только по команде ведущего
+  let lv = null;
+  let lvEnd = 0;
+  const markUnlocked = () => { if (!ytUnlocked) { ytUnlocked = true; unlockListeners.forEach((f) => f()); } };
+  function localPlayer(el, video) {
+    if (lv && lv.parentNode === el) { // тот же элемент — на iPhone он остаётся «разблокированным»
+      if (lv.dataset.src !== video.src) { lv.dataset.src = video.src; lv.src = mediaUrl(video.src); }
+      return lv;
+    }
+    if (ytHost === el) { ytPlayer = null; ytHost = null; }
+    el.innerHTML = '';
+    lv = document.createElement('video');
+    lv.setAttribute('playsinline', '');
+    lv.playsInline = true;
+    lv.controls = true;
+    lv.preload = 'auto';
+    lv.dataset.src = video.src;
+    lv.src = mediaUrl(video.src);
+    lv.style.cssText = 'width:100%;height:100%;background:#000';
+    lv.addEventListener('play', () => { if (!ytAllow) { lv.pause(); markUnlocked(); } });
+    lv.addEventListener('timeupdate', () => { if (lvEnd && lv.currentTime >= lvEnd) { lv.pause(); lvEnd = 0; } });
+    lv.addEventListener('pause', () => { ytAllow = false; });
+    lv.addEventListener('ended', () => { ytAllow = false; });
+    el.appendChild(lv);
+    return lv;
+  }
   function createPlayer(el, onReady) {
+    if (lv && lv.parentNode === el) lv = null;
     el.innerHTML = '<div id="ytPlayerBox"></div>';
     ytHost = el;
     ytPlayer = new window.YT.Player('ytPlayerBox', {
@@ -335,6 +362,7 @@ const S = (() => {
   }
   // подготовить плеер к вопросу, ничего не играя
   async function prepareVideo(el, video) {
+    if (video.src) { ytAllow = false; const v = localPlayer(el, video); v.pause(); return; }
     await loadYT();
     if (!window.YT || !window.YT.Player) return;
     if (ytPlayer && ytHost === el && ytPlayer.cueVideoById) { ytAllow = false; ytPlayer.cueVideoById({ videoId: video.id, startSeconds: video.start || 0 }); return; }
@@ -343,6 +371,15 @@ const S = (() => {
   // part: 'clip' — с начала (len секунд или до end), 'rest' — продолжить с from
   async function playVideo(el, video, part, len, from) {
     const start = video.start || 0;
+    if (video.src) {
+      const v = localPlayer(el, video);
+      ytAllow = true;
+      lvEnd = part === 'rest' ? 0 : len ? start + Number(len) : video.end || 0;
+      try { v.currentTime = part === 'rest' ? from || video.end || start : start; } catch { /* ещё не загрузилось */ }
+      v.muted = false;
+      try { await v.play(); markUnlocked(); } catch { ytAllow = false; toast('Нажмите на видео, чтобы включить звук'); }
+      return;
+    }
     let opts;
     if (part === 'rest') opts = { videoId: video.id, startSeconds: from || video.end || start };
     else {
@@ -364,7 +401,7 @@ const S = (() => {
     c.className = 'vcover ' + mode;
     c.textContent = mode === 'full' ? '♪ Слушаем…' : mode === 'unlock' ? '👆 Нажмите сюда один раз, чтобы слышать звук' : '';
   }
-  function stopVideo() { ytAllow = false; try { if (ytPlayer && ytPlayer.pauseVideo) ytPlayer.pauseVideo(); } catch { /* нет плеера */ } }
+  function stopVideo() { ytAllow = false; lvEnd = 0; try { if (lv) lv.pause(); if (ytPlayer && ytPlayer.pauseVideo) ytPlayer.pauseVideo(); } catch { /* нет плеера */ } }
   // ссылка YouTube -> { id, start }
   function parseYouTube(url) {
     const s = String(url || '').trim();

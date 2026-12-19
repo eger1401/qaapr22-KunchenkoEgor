@@ -344,6 +344,14 @@ function answerHtml(answer) {
   return `<button class="btn ghost wide peek" type="button" data-peek="${e(answer)}">Держите, чтобы подсмотреть ответ</button>`;
 }
 
+// кто-то ошибся, а остальные не знают — пропустить вопрос и вернуть ошибившимся баллы
+function forgiveHtml(q) {
+  if (q.forgiven && q.forgiven.length) return `<div class="status">Простили: ${q.forgiven.map((f) => `${nm(f.id)} +${f.amount}`).join(', ')}</div>`;
+  const lost = Object.entries(q.lost || {}).filter(([, n]) => n);
+  if (!lost.length) return '';
+  return `<button class="btn wide" data-act="forgive">🙏 Пропустить и простить — вернуть ${lost.map(([id, n]) => `${nm(id)} +${n}`).join(', ')}</button>`;
+}
+
 function audioHtml(q) {
   if (q.video && q.video.after && st.phase !== 'reveal') return '<span class="muted" style="font-size:13px">🎬 Видео мема можно будет включить после ответа.</span>';
   if (q.video) {
@@ -406,7 +414,7 @@ function ctrlHtml() {
           <button class="btn small wide" data-act="showImageNow">Показать всем сейчас</button>` : ''}
         ${q.secret ? (cast && st.phase !== 'reveal' ? `<button class="btn ghost wide peek" type="button" data-peek="${e(q.secret)}">Секрет задания — держите, чтобы увидеть</button>` : `<div class="answer">Секрет задания (видит только выполняющий): <b>${e(q.secret)}</b></div>`) : ''}
         ${st.phase === 'reveal' ? `<div class="answer">${S.isCard(q.type) ? '' : 'Ответ: '}<b>${e(q.answer)}</b></div>` : (S.isCard(q.type) ? '' : answerHtml(q.answer))}`;
-      if (st.phase === 'reveal') return h + '<button class="btn gold wide" data-act="toBoard">К табло</button>';
+      if (st.phase === 'reveal') return h + forgiveHtml(q) + '<button class="btn gold wide" data-act="toBoard">К табло</button>';
       if (st.answering) {
         if (q.type === 'gift') {
           return h + `<div class="answering-name">${nm(st.answering)}</div>
@@ -452,6 +460,7 @@ function ctrlHtml() {
         : `<button class="btn gold wide" data-act="openBuzz" style="padding:20px">Открыть кнопку</button>`)
         + (left.length ? `<span class="label">Отвечают все. Ещё не отвечали — нажмите, кого спросить:</span>
            <div class="assign">${left.map((p) => `<button class="btn small" data-assign="${e(p.id)}">${e(p.name)}</button>`).join('')}</div>` : '')
+        + forgiveHtml(q)
         + `<button class="btn ghost wide" data-act="reveal">Никто не ответил — пропустить вопрос</button>`;
     }
     case 'final-select': {

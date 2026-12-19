@@ -72,6 +72,18 @@
                 "after": true
               },
               "price": 500
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Дом нах*й не могу!» (мужик на острове пинает дом)",
+              "image": "memes/dom.jpg",
+              "video": {
+                "src": "memes/dom.mp4",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 600
             }
           ]
         },

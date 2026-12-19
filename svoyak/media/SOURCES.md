@@ -48,3 +48,9 @@
 - https://commons.wikimedia.org/wiki/File:Lady_Buddha_Da_Nang_5.jpg
 - https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Coastline.jpg
 - https://commons.wikimedia.org/wiki/File:Buddhist_temple_complex_on_the_Thuy_Son%2C_Da_Nang_Marble_Mountains_%282024%29_-_img_02.jpg
+- https://commons.wikimedia.org/wiki/File:Condom%2C_glow_in_the_dark.jpg
+- https://commons.wikimedia.org/wiki/File:Gags_ball_01.JPG
+- https://commons.wikimedia.org/wiki/File:Leather_paddle_2.jpg
+- https://commons.wikimedia.org/wiki/File:Darby_style_spreader_bar.jpg
+
+Мем «Дом нах*й не могу» (`media/memes/dom.jpg`, `dom.mp4`) — ролик прислал ведущий; обрезан по центру и сжат.

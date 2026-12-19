@@ -41,8 +41,11 @@
           if (q.big) q.big = String(q.big);
           if (q.imageFallback) q.imageFallback = String(q.imageFallback);
           if (q.secret) q.secret = String(q.secret); // видит только тот, кто нажал (задания «покажи/объясни/нарисуй»)
-          if (q.video && q.video.id) q.video = { id: String(q.video.id), start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined, after: !!q.video.after };
-          else delete q.video;
+          if (q.video && (q.video.id || q.video.src)) { // id — YouTube, src — свой файл из media/
+            const v = { start: Math.max(0, Number(q.video.start) || 0), end: Number(q.video.end) || 0, cover: ['full', 'top'].includes(q.video.cover) ? q.video.cover : undefined, after: !!q.video.after };
+            if (q.video.id) v.id = String(q.video.id); else v.src = String(q.video.src);
+            q.video = v;
+          } else delete q.video;
         });
       });
     });
@@ -114,7 +117,19 @@
       if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult, task: !!p.tasks, fresh: !!p.fresh }); // одинаковые названия считаем одной темой
     })));
     const used = new Set(history);
-    const qKeyOf = (q) => 'q:' + String(q.text + (q.secret || '')).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '').slice(0, 90);
+    const norm = (x) => String(x).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '');
+    const qKeyOf = (q) => { // картинка/видео тоже часть вопроса: «Угадайте мем по кадру» с разными кадрами — разные вопросы
+      const media = q.image || (q.video && (q.video.id || q.video.src)) || '';
+      return 'q:' + norm(q.text + (q.secret || '')).slice(0, 90) + (media ? '|' + norm(media).slice(-40) : '');
+    };
+    // в теме больше 5 вопросов — берём 5, сначала несыгранные, порядок как в пакете
+    const pick5 = (t) => {
+      if (t.questions.length <= 5) return t.questions;
+      const idx = t.questions.map((q, i) => i);
+      const fresh = shuffled(idx.filter((i) => !used.has(qKeyOf(t.questions[i]))));
+      const old = shuffled(idx.filter((i) => used.has(qKeyOf(t.questions[i]))));
+      return fresh.concat(old).slice(0, 5).sort((a, b) => a - b).map((i) => t.questions[i]);
+    };
     const names = new Set(); // в одной игре — без одинаковых названий тем
     const qs = new Set(); // и без одинаковых вопросов
     const chosen = [];
@@ -124,7 +139,8 @@
         if (chosen.length >= 15) break;
         if (names.has(x.t.name)) continue;
         if (x.task && chosen.filter((c) => c.task).length >= MAX_TASKS) continue;
-        const keys = x.t.questions.slice(0, 5).map(qKeyOf);
+        x.qs = x.qs || pick5(x.t);
+        const keys = x.qs.map(qKeyOf);
         if (keys.some((k) => qs.has(k) || (strict && used.has(k)))) continue; // вопрос уже был
         names.add(x.t.name);
         keys.forEach((k) => qs.add(k));
@@ -159,12 +175,12 @@
     for (let r = 0; r < rounds; r++) {
       const part = chosen.slice(r * 5, r * 5 + 5);
       mix.ids.push(...part.map((x) => x.id));
-      part.forEach((x) => x.t.questions.slice(0, 5).forEach((q) => mix.ids.push(qKeyOf(q))));
+      part.forEach((x) => x.qs.forEach((q) => mix.ids.push(qKeyOf(q))));
       mix.rounds.push({
         name: roundNames[r],
-        themes: part.map(({ t }) => ({
+        themes: part.map(({ t, qs }) => ({
           name: t.name,
-          questions: t.questions.slice(0, 5).map((q, j) => ({ ...q, type: 'normal', price: (r + 1) * 100 * (j + 1) })),
+          questions: qs.map((q, j) => ({ ...q, type: 'normal', price: (r + 1) * 100 * (j + 1) })),
         })),
       });
     }
@@ -513,6 +529,7 @@
         const { lose } = points(game.q);
         game.players[id].score -= lose;
         game.wrong.push(id);
+        if (lose) { game.q.lost = game.q.lost || {}; game.q.lost[id] = (game.q.lost[id] || 0) + lose; }
         log(`${name(id)} ошибается${lose ? ': −' + lose : ', без минуса'}`);
         game.answering = null;
         if (['normal', 'approx'].includes(game.q.type) && eligibleToBuzz().length) {
@@ -530,6 +547,19 @@
         game.answering = null;
         game.phase = 'reveal';
         log('Никто не ответил');
+      },
+      // никто не знает ответа — пропускаем вопрос и возвращаем ошибившимся потерянные баллы
+      forgive() {
+        if (!game.q || !(game.phase === 'question' || game.phase === 'reveal')) return;
+        const lost = game.q.lost || {};
+        const back = Object.keys(lost).filter((id) => game.players[id] && lost[id]);
+        back.forEach((id) => { game.players[id].score += lost[id]; });
+        game.q.lost = {};
+        game.q.forgiven = back.map((id) => ({ id, amount: lost[id] }));
+        game.buzzOpen = false;
+        game.answering = null;
+        game.phase = 'reveal';
+        log(back.length ? 'Вопрос пропущен, баллы вернули: ' + back.map((id) => `${name(id)} +${lost[id]}`).join(', ') : 'Вопрос пропущен');
       },
       toBoard() {
         if (game.phase === 'question' || game.phase === 'reveal') {
@@ -789,7 +819,7 @@
       };
 
       if (game.q) {
-        v.q = { t: game.q.t, i: game.q.i, theme: game.q.theme, price: game.q.price, type: game.q.type, text: game.q.text, image: game.q.image, audio: game.q.audio, melody: game.q.melody, bpm: game.q.bpm, big: game.q.big, video: game.q.video, amount: game.q.amount, imageFallback: game.q.imageFallback };
+        v.q = { t: game.q.t, i: game.q.i, theme: game.q.theme, price: game.q.price, type: game.q.type, text: game.q.text, image: game.q.image, audio: game.q.audio, melody: game.q.melody, bpm: game.q.bpm, big: game.q.big, video: game.q.video, amount: game.q.amount, imageFallback: game.q.imageFallback, lost: game.q.lost || {}, forgiven: game.q.forgiven || null };
         v.media = game.media || null;
         Object.assign(v.q, points(game.q));
         if (game.q.type === 'auction') {
