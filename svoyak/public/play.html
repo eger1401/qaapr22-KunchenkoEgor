@@ -216,7 +216,7 @@ function mainHtml(me, f, myFinal) {
       else if (st.buzzOpen && pressed) { cls = 'mine'; label = 'Нажато!<br><small>ждём остальных</small>'; }
       else if (st.buzzOpen) { cls = 'open'; label = 'ЖМИ!'; }
       const mustAnswer = !st.answering && !st.wrong.includes(id) && st.buzzOpen
-        ? '<p class="center" style="margin:0;font-weight:600">Отвечают все — жми и отвечай!</p>' : '';
+        ? `<p class="center" style="margin:0;font-weight:600">${String(q.theme || '').startsWith('Задание') ? 'Кто первым нажмёт — выполняет задание!' : 'Отвечают все — жми и отвечай!'}</p>` : '';
       return head + body + `<button class="buzz ${cls}" id="buzz" type="button">${label}</button>` + mustAnswer;
     }
     case 'final-select': {

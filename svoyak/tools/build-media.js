@@ -23,6 +23,17 @@ const hStripes = (h, colors) => frame(W, h, colors.map((c, i) => `<rect x="0" y=
 const vStripes = (h, colors) => frame(W, h, colors.map((c, i) => `<rect x="${(W / colors.length) * i}" y="0" width="${W / colors.length + 0.5}" height="${h}" fill="${c}"/>`).join(''));
 const nordic = (h, bg, cross, ux, uy) => frame(W, h, `<rect width="${W}" height="${h}" fill="${bg}"/><rect x="${ux * 5}" y="0" width="${ux * 2}" height="${h}" fill="${cross}"/><rect x="0" y="${uy * 4}" width="${W}" height="${uy * 2}" fill="${cross}"/>`);
 
+// пятиконечная звезда: центр, внешний радиус
+function star(cx, cy, r) {
+  const pts = [];
+  for (let k = 0; k < 10; k++) {
+    const rr = k % 2 ? r * 0.382 : r;
+    const ang = -Math.PI / 2 + (k * Math.PI) / 5;
+    pts.push(`${(cx + rr * Math.cos(ang)).toFixed(1)},${(cy + rr * Math.sin(ang)).toFixed(1)}`);
+  }
+  return pts.join(' ');
+}
+
 const flags = {
   japan: frame(W, 200, `<rect width="300" height="200" fill="#fff"/><circle cx="150" cy="100" r="60" fill="#BC002D"/>`),
   germany: hStripes(180, ['#000000', '#DD0000', '#FFCE00']),
@@ -44,6 +55,17 @@ const flags = {
   romania: vStripes(200, ['#002B7F', '#FCD116', '#CE1126']),
   lithuania: hStripes(180, ['#FDB913', '#006A44', '#C1272D']),
   norway: frame(W, 218, `<rect width="300" height="218" fill="#BA0C2F"/><rect x="${W / 22 * 5}" y="0" width="${W / 22 * 4}" height="218" fill="#fff"/><rect x="0" y="${218 / 16 * 6}" width="300" height="${218 / 16 * 4}" fill="#fff"/><rect x="${W / 22 * 6}" y="0" width="${W / 22 * 2}" height="218" fill="#00205B"/><rect x="0" y="${218 / 16 * 7}" width="300" height="${218 / 16 * 2}" fill="#00205B"/>`),
+  // сезон 4: Азия и Океания, флаги-близнецы
+  vietnam: frame(W, 200, `<rect width="300" height="200" fill="#DA251D"/><polygon points="${star(150, 100, 60)}" fill="#FFFF00"/>`),
+  thailand: frame(W, 200, `<rect width="300" height="200" fill="#A51931"/><rect y="33.3" width="300" height="133.4" fill="#F4F5F8"/><rect y="66.7" width="300" height="66.6" fill="#2D2A4A"/>`),
+  bangladesh: frame(W, 180, `<rect width="300" height="180" fill="#006A4E"/><circle cx="135" cy="90" r="60" fill="#F42A41"/>`),
+  laos: frame(W, 200, `<rect width="300" height="200" fill="#CE1126"/><rect y="50" width="300" height="100" fill="#002868"/><circle cx="150" cy="100" r="40" fill="#fff"/>`),
+  palau: frame(W, 188, `<rect width="300" height="188" fill="#4AADD6"/><circle cx="130" cy="94" r="56" fill="#FFDE00"/>`),
+  monaco: hStripes(200, ['#CE1126', '#FFFFFF']),
+  chad: vStripes(200, ['#002664', '#FECB00', '#C60C30']),
+  luxembourg: hStripes(180, ['#EA141D', '#FFFFFF', '#51ADDA']),
+  guinea: vStripes(200, ['#CE1126', '#FCD116', '#009460']),
+  mali: vStripes(200, ['#14B53A', '#FCD116', '#CE1126']),
   // сезон 3
   bulgaria: hStripes(180, ['#FFFFFF', '#00966E', '#D62612']),
   colombia: frame(W, 200, `<rect width="300" height="100" fill="#FCD116"/><rect y="100" width="300" height="50" fill="#003893"/><rect y="150" width="300" height="50" fill="#CE1126"/>`),

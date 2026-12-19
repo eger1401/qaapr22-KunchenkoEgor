@@ -8,24 +8,41 @@
     "title": "Случайный микс 18+"
   },
   {
-    "file": "sezon3_1.json",
-    "title": "Сезон 3 — часть 1",
+    "file": "sezon4_1.json",
+    "title": "Сезон 4 — вопросы 1",
     "mix": true
+  },
+  {
+    "file": "sezon4_2.json",
+    "title": "Сезон 4 — вопросы 2",
+    "mix": true
+  },
+  {
+    "file": "sezon4_tasks.json",
+    "title": "Сезон 4 — задания",
+    "mix": true
+  },
+  {
+    "file": "finals4.json",
+    "title": "Финалы: сезон 4",
+    "mix": true,
+    "hidden": true
+  },
+  {
+    "file": "sezon3_1.json",
+    "title": "Сезон 3 — часть 1"
   },
   {
     "file": "sezon3_2.json",
-    "title": "Сезон 3 — часть 2",
-    "mix": true
+    "title": "Сезон 3 — часть 2"
   },
   {
     "file": "sezon3_3.json",
-    "title": "Сезон 3 — часть 3",
-    "mix": true
+    "title": "Сезон 3 — часть 3"
   },
   {
     "file": "finals3.json",
     "title": "Финалы: сезон 3",
-    "mix": true,
     "hidden": true
   },
   {

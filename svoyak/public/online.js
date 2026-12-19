@@ -130,8 +130,8 @@ const SvoyakOnline = (() => {
     let packs = [
       { file: '@random', title: 'Случайный микс' },
       { file: '@random18', title: 'Случайный микс 18+' },
-      ...['sezon3_1', 'sezon3_2', 'sezon3_3'].map((f) => ({ file: f + '.json', title: f, mix: true })),
-      { file: 'finals3.json', title: 'finals', mix: true, hidden: true },
+      ...['sezon4_1', 'sezon4_2', 'sezon4_tasks'].map((f) => ({ file: f + '.json', title: f, mix: true })),
+      { file: 'finals4.json', title: 'finals', mix: true, hidden: true },
     ];
     let engine = null;
     let links = [];

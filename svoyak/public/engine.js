@@ -108,17 +108,19 @@
   function buildMix(packs, history = [], opts = {}) {
     const all = [];
     packs.forEach((p) => (p.rounds || []).forEach((r) => r.themes.forEach((t) => {
-      if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult }); // одинаковые названия считаем одной темой
+      if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult, task: !!p.tasks }); // одинаковые названия считаем одной темой
     })));
     const used = new Set(history);
     const qKeyOf = (q) => 'q:' + String(q.text).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '').slice(0, 60);
     const names = new Set(); // в одной игре — без одинаковых названий тем
     const qs = new Set(); // и без одинаковых вопросов
     const chosen = [];
+    const MAX_TASKS = 4; // тем-заданий в одной игре не больше
     const take = (list, strict) => {
       for (const x of list) {
         if (chosen.length >= 15) break;
         if (names.has(x.t.name)) continue;
+        if (x.task && chosen.filter((c) => c.task).length >= MAX_TASKS) continue;
         const keys = x.t.questions.slice(0, 5).map(qKeyOf);
         if (keys.some((k) => qs.has(k) || (strict && used.has(k)))) continue; // вопрос уже был
         names.add(x.t.name);
@@ -138,7 +140,15 @@
     take(shuffled(all.filter((x) => !used.has(x.id))), true);
     const historyReset = chosen.length < 15; // всё сыграно — начинаем новый круг
     if (historyReset) take(shuffled(all), false);
-    chosen.splice(0, chosen.length, ...shuffled(chosen)); // взрослые темы — по разным раундам
+    // перемешиваем и раскладываем задания по разным раундам
+    {
+      const R = Math.max(1, Math.min(3, Math.floor(chosen.length / 5)));
+      const slots = Array.from({ length: R }, () => []);
+      shuffled(chosen.filter((c) => c.task)).forEach((c, k) => slots[k % R].push(c));
+      const rest = shuffled(chosen.filter((c) => !c.task));
+      slots.forEach((sl) => { while (sl.length < 5 && rest.length) sl.push(rest.shift()); });
+      chosen.splice(0, chosen.length, ...slots.flatMap((sl) => shuffled(sl)), ...rest);
+    }
     const roundNames = ['Первый раунд', 'Второй раунд', 'Третий раунд'];
     const rounds = Math.max(1, Math.min(3, Math.floor(chosen.length / 5)));
     const mix = { title: opts.adult ? 'Случайный микс 18+' : 'Случайный микс', mix: true, adult: !!opts.adult, rounds: [], ids: [], historyReset };
