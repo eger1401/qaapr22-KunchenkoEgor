@@ -108,7 +108,7 @@
   function buildMix(packs, history = [], opts = {}) {
     const all = [];
     packs.forEach((p) => (p.rounds || []).forEach((r) => r.themes.forEach((t) => {
-      if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult, task: !!p.tasks }); // одинаковые названия считаем одной темой
+      if (t.questions.length >= 5) all.push({ id: t.name, t, adult: !!p.adult, task: !!p.tasks, fresh: !!p.fresh }); // одинаковые названия считаем одной темой
     })));
     const used = new Set(history);
     const qKeyOf = (q) => 'q:' + String(q.text).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '').slice(0, 60);
@@ -137,6 +137,7 @@
       const quota = shuffled(adult.filter((x) => !used.has(x.id))).concat(shuffled(adult.filter((x) => used.has(x.id)))).slice(0, opts.adult);
       take(quota, true);
     }
+    take(shuffled(all.filter((x) => x.fresh && !used.has(x.id))), true); // самые свежие пакеты — в первую очередь
     take(shuffled(all.filter((x) => !used.has(x.id))), true);
     const historyReset = chosen.length < 15; // всё сыграно — начинаем новый круг
     if (historyReset) take(shuffled(all), false);
