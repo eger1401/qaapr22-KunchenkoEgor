@@ -65,6 +65,9 @@
 - https://www.youtube.com/watch?v=HcfHBgUTn7I — «Ну нахер!» («Очень страшное кино 2»)
 - https://www.youtube.com/watch?v=ZnYX_vsqBQg — «Тагил!»
 - https://www.youtube.com/watch?v=nwmJUxIc_3o — «В стекло не попади!»
-- https://www.youtube.com/watch?v=NBRaDDPqcRQ — «Честный мальчик» — тот, что тоже хотел шоколадку
 - https://www.youtube.com/watch?v=cMIHLzuJ4Wg — «Салат меня бесит, а чай вкусный» (Никита Литвинков)
 - https://www.youtube.com/watch?v=WgZ8Y3YQavc — Пьяный сторож встречает губернатора Приморья
+- https://www.youtube.com/watch?v=dQw4w9WgXcQ — Рикролл — Rick Astley «Never Gonna Give You Up»
+- https://www.youtube.com/watch?v=FDN-9148FPs — «Я тоже хочу шоколадку!»
+- https://www.youtube.com/watch?v=P5EG9A26tL8 — «Меня сначала закрыли, потом шарик не дали! Никакого праздника!»
+- https://www.youtube.com/watch?v=1_7wr0CrIA8 — «Я когда вырасту, хочу спиться и умереть от пьянки»

@@ -161,6 +161,19 @@
           "name": "Мем по кадру 3",
           "questions": [
             {
+              "text": "Угадайте мем по кадру: что это за мем?",
+              "answer": "Рикролл — Rick Astley «Never Gonna Give You Up»",
+              "image": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/dQw4w9WgXcQ/2.jpg",
+              "video": {
+                "id": "dQw4w9WgXcQ",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 100
+            },
+            {
               "text": "Угадайте мем по кадру: какая там фраза?",
               "answer": "«Да ладно?!» (Якубович)",
               "image": "https://i.ytimg.com/vi/ik8I9YtPqhY/hq2.jpg",
@@ -171,7 +184,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 100
+              "price": 200
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -184,7 +197,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 200
+              "price": 300
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -197,7 +210,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 300
+              "price": 400
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -210,7 +223,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 400
+              "price": 500
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -223,7 +236,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 500
+              "price": 600
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -236,7 +249,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 600
+              "price": 700
             }
           ]
         },
@@ -283,12 +296,12 @@
               "price": 300
             },
             {
-              "text": "Угадайте мем по кадру: что там происходит?",
-              "answer": "«Честный мальчик» — тот, что тоже хотел шоколадку",
-              "image": "https://i.ytimg.com/vi/NBRaDDPqcRQ/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/NBRaDDPqcRQ/2.jpg",
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Я тоже хочу шоколадку!»",
+              "image": "https://i.ytimg.com/vi/FDN-9148FPs/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/FDN-9148FPs/2.jpg",
               "video": {
-                "id": "NBRaDDPqcRQ",
+                "id": "FDN-9148FPs",
                 "start": 0,
                 "end": 0,
                 "after": true
@@ -320,6 +333,32 @@
                 "after": true
               },
               "price": 600
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Меня сначала закрыли, потом шарик не дали! Никакого праздника!»",
+              "image": "https://i.ytimg.com/vi/P5EG9A26tL8/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/P5EG9A26tL8/2.jpg",
+              "video": {
+                "id": "P5EG9A26tL8",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 700
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Я когда вырасту, хочу спиться и умереть от пьянки»",
+              "image": "https://i.ytimg.com/vi/1_7wr0CrIA8/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/1_7wr0CrIA8/2.jpg",
+              "video": {
+                "id": "1_7wr0CrIA8",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 800
             }
           ]
         }
