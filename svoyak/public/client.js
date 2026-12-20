@@ -282,7 +282,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '37 · сезон 8: новые темы';
+  const VERSION = '38 · хиты 2000-х, логотипы, настоящие вывески';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
@@ -346,7 +346,7 @@ const S = (() => {
     ytHost = el;
     ytPlayer = new window.YT.Player('ytPlayerBox', {
       width: '100%', height: '100%',
-      playerVars: { playsinline: 1, rel: 0, controls: 1 },
+      playerVars: { playsinline: 1, rel: 0, controls: 1, fs: 0, iv_load_policy: 3 }, // fs: 0 — без полноэкранного режима, где шторка не закрывает название
       events: {
         onReady: (e) => onReady(e.target),
         onStateChange: (e) => {

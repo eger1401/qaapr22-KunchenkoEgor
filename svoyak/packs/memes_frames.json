@@ -62,19 +62,6 @@
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Ватафак, мазафака, он яйцами п*зданулся»",
-              "image": "https://i.ytimg.com/vi/urJzYzX3mjc/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/urJzYzX3mjc/2.jpg",
-              "video": {
-                "id": "urJzYzX3mjc",
-                "start": 0,
-                "end": 0,
-                "after": true
-              },
-              "price": 500
-            },
-            {
-              "text": "Угадайте мем по кадру: какая там фраза?",
               "answer": "«Дом нах*й не могу!» (мужик на острове пинает дом)",
               "image": "memes/dom.jpg",
               "video": {
@@ -83,13 +70,26 @@
                 "end": 0,
                 "after": true
               },
-              "price": 600
+              "price": 500
             }
           ]
         },
         {
           "name": "Мем по кадру 2",
           "questions": [
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Да ладно?!» (Якубович)",
+              "image": "https://i.ytimg.com/vi/ik8I9YtPqhY/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/ik8I9YtPqhY/2.jpg",
+              "video": {
+                "id": "ik8I9YtPqhY",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 100
+            },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
               "answer": "«Ты кто такой? Давай, до свидания!»",
@@ -101,7 +101,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 100
+              "price": 200
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -114,28 +114,15 @@
                 "end": 0,
                 "after": true
               },
-              "price": 200
-            },
-            {
-              "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Я в своём познании настолько преисполнился…»",
-              "image": "https://i.ytimg.com/vi/aTGdTZQJTLM/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/aTGdTZQJTLM/2.jpg",
-              "video": {
-                "id": "aTGdTZQJTLM",
-                "start": 0,
-                "end": 0,
-                "after": true
-              },
               "price": 300
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Трололо» (Эдуард Хиль)",
-              "image": "https://i.ytimg.com/vi/AeTew6QfgvI/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/AeTew6QfgvI/2.jpg",
+              "answer": "«Я в своём познании настолько преисполнился…»",
+              "image": "https://i.ytimg.com/vi/Ht_W1Yq99n0/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/Ht_W1Yq99n0/2.jpg",
               "video": {
-                "id": "AeTew6QfgvI",
+                "id": "Ht_W1Yq99n0",
                 "start": 0,
                 "end": 0,
                 "after": true
@@ -144,11 +131,11 @@
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Обнял, приподнял, положил на пол»",
-              "image": "https://i.ytimg.com/vi/qOMmPqNRpn8/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/qOMmPqNRpn8/2.jpg",
+              "answer": "«Трололо» (Эдуард Хиль)",
+              "image": "https://i.ytimg.com/vi/AeTew6QfgvI/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/AeTew6QfgvI/2.jpg",
               "video": {
-                "id": "qOMmPqNRpn8",
+                "id": "AeTew6QfgvI",
                 "start": 0,
                 "end": 0,
                 "after": true
@@ -175,19 +162,6 @@
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Да ладно?!» (Якубович)",
-              "image": "https://i.ytimg.com/vi/ik8I9YtPqhY/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/ik8I9YtPqhY/2.jpg",
-              "video": {
-                "id": "ik8I9YtPqhY",
-                "start": 0,
-                "end": 0,
-                "after": true
-              },
-              "price": 200
-            },
-            {
-              "text": "Угадайте мем по кадру: какая там фраза?",
               "answer": "«Если я ношу кандибобер на голове, это не значит, что я женщина лёгкого поведения»",
               "image": "https://i.ytimg.com/vi/xlOjWHWzSYM/hq2.jpg",
               "imageFallback": "https://i.ytimg.com/vi/xlOjWHWzSYM/2.jpg",
@@ -197,7 +171,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 300
+              "price": 200
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -210,7 +184,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 400
+              "price": 300
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -223,7 +197,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 500
+              "price": 400
             },
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
@@ -236,7 +210,7 @@
                 "end": 0,
                 "after": true
               },
-              "price": 600
+              "price": 500
             }
           ]
         },
@@ -368,10 +342,10 @@
             {
               "text": "Угадайте мем по кадру: какая там фраза?",
               "answer": "«Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)",
-              "image": "https://i.ytimg.com/vi/pxrqirsC-Zo/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/pxrqirsC-Zo/2.jpg",
+              "image": "https://i.ytimg.com/vi/gFjkLDa-qFQ/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/gFjkLDa-qFQ/2.jpg",
               "video": {
-                "id": "pxrqirsC-Zo",
+                "id": "gFjkLDa-qFQ",
                 "start": 0,
                 "end": 0,
                 "after": true

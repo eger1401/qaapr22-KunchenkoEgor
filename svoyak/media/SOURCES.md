@@ -25,12 +25,10 @@
 - https://www.youtube.com/watch?v=v7lqKB1Zzio — Мем  Вы кто такие Я вас не звал, идите най / без матов / Мемы / приколы / я вас не звал
 - https://www.youtube.com/watch?v=TFx0ptL16lU — Это мой гриб!! (оригинал)
 - https://www.youtube.com/watch?v=RtX25mDbxzM — Ля ты крыса
-- https://www.youtube.com/watch?v=urJzYzX3mjc — Ватафак Мазафака, он яйцами п*знулся
 - https://www.youtube.com/watch?v=UFUtDdgEYwk — Ты кто такой,давай до свидания!(Ti kto takoy,davay dosvidaniya!)
 - https://www.youtube.com/watch?v=GxzHBKk_RsE — Мем |  Ты втираешь мне какую-то дичь! Оригинал мема
-- https://www.youtube.com/watch?v=aTGdTZQJTLM — Мем | Я в своем познании настолько преисполнился.... Оригинал мема
+- https://www.youtube.com/watch?v=Ht_W1Yq99n0 — «Я в своём познании настолько преисполнился…» (оригинал)
 - https://www.youtube.com/watch?v=AeTew6QfgvI — Эдуард Хиль "Вокализ" (1976)
-- https://www.youtube.com/watch?v=qOMmPqNRpn8 — обнял, приподнял, положил на пол
 
 Сезон 6 (`sezon6_18.json`, `sezon6_places.json`) — фото с Wikimedia Commons (страницы файлов с лицензией):
 - https://commons.wikimedia.org/wiki/File:Vibratoren_bunt_DSCF7424.jpg
@@ -72,38 +70,62 @@
 - https://www.youtube.com/watch?v=P5EG9A26tL8 — «Меня сначала закрыли, потом шарик не дали! Никакого праздника!»
 - https://www.youtube.com/watch?v=1_7wr0CrIA8 — «Я когда вырасту, хочу спиться и умереть от пьянки»
 - https://www.youtube.com/watch?v=wEFBvYRFfw4 — «I am feel, I am very feel» (Усик)
-- https://www.youtube.com/watch?v=pxrqirsC-Zo — «Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)
+- https://www.youtube.com/watch?v=gFjkLDa-qFQ — «Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)
 - https://www.youtube.com/watch?v=whcZzvTycEI — «Сокиабле!» — папа учит сына английскому («Хата на тата»)
 - https://www.youtube.com/watch?v=3dspRH8e8dw — «Москва, бам! Батя в здании!» (Усик)
 
-Сезон 7 (`sezon7.json`):
-- Вывески `media/signs/*.jpg` нарисованы скриптом `tools/build-signs.py` (шрифты Google Fonts, OFL).
-- https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D1%81%D1%83%D0%B9%D0%B5%D0%BA%2C_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD_%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%2C_%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B0_%282%29.jpg
-- https://commons.wikimedia.org/wiki/File:Engrish_grilled_german.jpg
-- https://commons.wikimedia.org/wiki/File:Chinglish-GoStraightOnPublic.JPG
-- https://commons.wikimedia.org/wiki/File:Chinglish_1_%284263575686%29.jpg
-- https://commons.wikimedia.org/wiki/File:Example_of_Engrish_on_sign_in_winery_near_Iwamizawa%2C_Japan.jpg
-- https://commons.wikimedia.org/wiki/File:Engrish_Example.jpg
-- Гимны, песни, саундтреки и заставки — YouTube-плеер по ссылке:
-  - https://www.youtube.com/watch?v=3t2SpQVRses — Украина
-  - https://www.youtube.com/watch?v=w5x_9KEogM8 — США
-  - https://www.youtube.com/watch?v=5g4fhqCSdLQ — Франция («Марсельеза»)
-  - https://www.youtube.com/watch?v=TNeyM639Ouo — Великобритания («God Save the King»)
-  - https://www.youtube.com/watch?v=ADMBnmgN2aQ — Германия
-  - https://www.youtube.com/watch?v=kqAP9c2hJ6k — Италия
-  - https://www.youtube.com/watch?v=teeOavr7yLg — Япония («Кими га ё»)
-  - https://www.youtube.com/watch?v=mjrrVrmdK0M — Испания (у гимна нет слов!)
-  - https://www.youtube.com/watch?v=dxLEvDig9Do — Бразилия
-  - https://www.youtube.com/watch?v=WbP7pxJgc-Y — Вьетнам
+Сезон 7 (`sezon7.json`) — фото табличек и логотипы с Wikimedia Commons (по ссылке, лицензии на страницах файлов):
+- https://commons.wikimedia.org/wiki/File:Nosmokingtray.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Beware_of_cat.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Sign_prohibiting_skiing_in_the_summer.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Paradox.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:2016_366_39_More_signs_of_confusion_%2824611613520%29.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:A_contradiction_in_terms%5E_-_geograph.org.uk_-_527952.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:00h80min%21.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Ducks_and_staff_only_%28sign%29_%2814191923469%29.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Parking_Only%2C_all_others_will_be_crushed_%28Dr%C3%B4me%2C_mai_2022%29.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Close_Gate_in_Case_of_Zombie_Outbreak.jpg  (Абсурдные таблички: что не так?)
+- https://commons.wikimedia.org/wiki/File:Ichetucknee_Springs_State_Park_misspelled_sign.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:Buglar_Alarms_-_geograph.org.uk_-_2017674.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:Kids_Lift_Men_%2822619102077%29.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:An_amusing_warning._Hell%27s_Gate%2C_Tikitere%2C_New_Zealand_%282010-07-09%29_%22WARNING_-_PERSONS_WHO_THROW_LITTER_OR_STONES_INTO_THE_THERMAL_POOLS_MAY_BE_ASKED_TO_RETRIEVE_THEM_-_MANAGEMENT_HELL%27S_GATE%22.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:Dunglish.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:Klimastreik_Potsdam_14.02.2025_12.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:A_Postrophe_Rules_-_Bicycle%27s_%28sic%29_Will_Be_Removed_%285598101411%29.jpg  (Найди ошибку на вывеске)
+- https://commons.wikimedia.org/wiki/File:Engrish_grilled_german.jpg  (Кривой перевод на табличках)
+- https://commons.wikimedia.org/wiki/File:Chinglish-GoStraightOnPublic.JPG  (Кривой перевод на табличках)
+- https://commons.wikimedia.org/wiki/File:Chinglish_1_%284263575686%29.jpg  (Кривой перевод на табличках)
+- https://commons.wikimedia.org/wiki/File:Example_of_Engrish_on_sign_in_winery_near_Iwamizawa%2C_Japan.jpg  (Кривой перевод на табличках)
+- https://commons.wikimedia.org/wiki/File:Engrish_Example.jpg  (Кривой перевод на табличках)
+- https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:McDonald%27s_Golden_Arches.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Logo_NIKE.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Mercedes-Logo.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Mitsubishi_logo.svg  (Угадай логотип: бренды и машины)
+- https://commons.wikimedia.org/wiki/File:Facebook_f_logo_%282019%29.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:YouTube_full-color_icon_%282017%29.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:WhatsApp.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Instagram_logo_2016.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Telegram_logo.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Windows_logo_-_2012.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Google_Chrome_icon_%28February_2022%29.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Logo_of_Twitter.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Spotify_icon.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Android_robot.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Firefox_logo%2C_2019.svg  (Угадай логотип: приложения)
+- https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg  (Угадай логотип: приложения)
+- Песни, саундтреки и заставки — YouTube-плеер по ссылке:
   - https://www.youtube.com/watch?v=9bZkp7q19f0 — PSY — «Gangnam Style»
-  - https://www.youtube.com/watch?v=kJQP7kiw5Fk — Luis Fonsi feat. Daddy Yankee — «Despacito»
+  - https://www.youtube.com/watch?v=gm3-m2CFVWM — Luis Fonsi feat. Daddy Yankee — «Despacito»
   - https://www.youtube.com/watch?v=JGwWNGJdvx8 — Ed Sheeran — «Shape of You»
-  - https://www.youtube.com/watch?v=7Ya2U8XN_Zw — Mark Ronson feat. Bruno Mars — «Uptown Funk»
-  - https://www.youtube.com/watch?v=fHI8X4OXluQ — The Weeknd — «Blinding Lights»
-  - https://www.youtube.com/watch?v=b23AjeRBXSU — t.A.T.u. — «Нас не догонят»
-  - https://www.youtube.com/watch?v=Ezfv3J0jsnY — Звери — «Районы-кварталы»
+  - https://www.youtube.com/watch?v=W8FUmkw3a4U — Mark Ronson feat. Bruno Mars — «Uptown Funk»
+  - https://www.youtube.com/watch?v=XwxLwG2_Sxk — The Weeknd — «Blinding Lights»
+  - https://www.youtube.com/watch?v=zOhH8cp93lE — t.A.T.u. — «Нас не догонят»
+  - https://www.youtube.com/watch?v=CqZJ1aT1eYY — Звери — «Районы-кварталы»
   - https://www.youtube.com/watch?v=fQX6qmLNamM — Верка Сердючка — «Dancing Lasha Tumbai»
-  - https://www.youtube.com/watch?v=n3Go8ub9a1k — Время и Стекло — «Имя 505»
+  - https://www.youtube.com/watch?v=BLQqRGSyT4M — Время и Стекло — «Имя 505»
   - https://www.youtube.com/watch?v=--Wokwe4-i0 — Океан Ельзи — «Обійми»
   - https://www.youtube.com/watch?v=F2RnxZnubCM — «Титаник» (Селин Дион — «My Heart Will Go On»)
   - https://www.youtube.com/watch?v=dFBBKfw59kA — «Пираты Карибского моря»
@@ -115,3 +137,27 @@
   - https://www.youtube.com/watch?v=dInPNLoaaB4 — «Чип и Дейл спешат на помощь»
   - https://www.youtube.com/watch?v=kamhYmPVdVA — «Утиные истории»
   - https://www.youtube.com/watch?v=MyCnrWd7vVY — «Покемон»
+  - https://www.youtube.com/watch?v=3xx0s147Xj4 — O-Zone — «Dragostea Din Tei» («Нума-нума»)
+  - https://www.youtube.com/watch?v=u9ARYzXyp08 — Lady Gaga — «Poker Face»
+  - https://www.youtube.com/watch?v=ipii7KbbJLY — The Black Eyed Peas — «I Gotta Feeling»
+  - https://www.youtube.com/watch?v=eVTXPUF4Oz4 — Linkin Park — «In the End»
+  - https://www.youtube.com/watch?v=RqIRp4QE-1k — OutKast — «Hey Ya!»
+  - https://www.youtube.com/watch?v=Fza-mF31CuQ — Beyoncé feat. Jay-Z — «Crazy in Love»
+  - https://www.youtube.com/watch?v=j8tZs6G_h7U — The Killers — «Mr. Brightside»
+  - https://www.youtube.com/watch?v=N9KSvSBfFYA — Eminem — «Without Me»
+  - https://www.youtube.com/watch?v=1u7WN2zBEDc — Би-2 — «Полковнику никто не пишет»
+  - https://www.youtube.com/watch?v=eNWfAvwxiCE — ВИА Гра — «Попытка №5»
+  - https://www.youtube.com/watch?v=tnZPDs9qepA — Бумбокс — «Вахтёрам»
+  - https://www.youtube.com/watch?v=N2i0xvcFUZ0 — Потап и Настя — «Не пара»
+  - https://www.youtube.com/watch?v=zcoGTd6I1PM — Дима Билан — «Невозможное возможно»
+  - https://www.youtube.com/watch?v=z2AmjZbEWgE — Банд’Эрос — «Коламбия Пикчерз не представляет»
+  - https://www.youtube.com/watch?v=MjLmxN7XdSA — Винтаж — «Ева»
+  - https://www.youtube.com/watch?v=o_hZqbl-RIk — Serebro — «Song #1»
+  - https://www.youtube.com/watch?v=2zvd1JQ0EKY — Los del Río — «Macarena»
+  - https://www.youtube.com/watch?v=htQJxJ0YWoI — Aqua — «Barbie Girl»
+  - https://www.youtube.com/watch?v=69Wqhhun5_o — Nirvana — «Smells Like Teen Spirit»
+  - https://www.youtube.com/watch?v=fw-QRyQcFH8 — Spice Girls — «Wannabe»
+  - https://www.youtube.com/watch?v=nbmVTIYkbOo — Britney Spears — «…Baby One More Time»
+  - https://www.youtube.com/watch?v=fPO76Jlnz6c — Coolio — «Gangsta’s Paradise»
+  - https://www.youtube.com/watch?v=zA52uNzx7Y4 — Eiffel 65 — «Blue (Da Ba Dee)»
+  - https://www.youtube.com/watch?v=OFNrN_6Ta5I — Haddaway — «What Is Love»

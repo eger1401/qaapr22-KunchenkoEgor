@@ -1,130 +1,10 @@
 {
-  "title": "Сезон 7 — гимны, музыка, приколы, вывески",
+  "title": "Сезон 7 — музыка, логотипы, приколы, вывески",
   "fresh": true,
   "rounds": [
     {
       "name": "Первый раунд",
       "themes": [
-        {
-          "name": "Гимн страны по первым нотам",
-          "questions": [
-            {
-              "price": 100,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Украина",
-              "video": {
-                "id": "3t2SpQVRses",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 200,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "США",
-              "video": {
-                "id": "w5x_9KEogM8",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 300,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Франция («Марсельеза»)",
-              "video": {
-                "id": "5g4fhqCSdLQ",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 400,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Великобритания («God Save the King»)",
-              "video": {
-                "id": "TNeyM639Ouo",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 500,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Германия",
-              "video": {
-                "id": "ADMBnmgN2aQ",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            }
-          ]
-        },
-        {
-          "name": "Гимны: посложнее",
-          "questions": [
-            {
-              "price": 100,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Италия",
-              "video": {
-                "id": "kqAP9c2hJ6k",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 200,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Япония («Кими га ё»)",
-              "video": {
-                "id": "teeOavr7yLg",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 300,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Испания (у гимна нет слов!)",
-              "video": {
-                "id": "mjrrVrmdK0M",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 400,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Бразилия",
-              "video": {
-                "id": "dxLEvDig9Do",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            },
-            {
-              "price": 500,
-              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
-              "answer": "Вьетнам",
-              "video": {
-                "id": "WbP7pxJgc-Y",
-                "start": 0,
-                "end": 0,
-                "cover": "full"
-              }
-            }
-          ]
-        },
         {
           "name": "Музыка: хиты 2010-х по вступлению",
           "questions": [
@@ -144,7 +24,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "Luis Fonsi feat. Daddy Yankee — «Despacito»",
               "video": {
-                "id": "kJQP7kiw5Fk",
+                "id": "gm3-m2CFVWM",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -166,7 +46,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "Mark Ronson feat. Bruno Mars — «Uptown Funk»",
               "video": {
-                "id": "7Ya2U8XN_Zw",
+                "id": "W8FUmkw3a4U",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -177,7 +57,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "The Weeknd — «Blinding Lights»",
               "video": {
-                "id": "fHI8X4OXluQ",
+                "id": "XwxLwG2_Sxk",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -193,7 +73,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "t.A.T.u. — «Нас не догонят»",
               "video": {
-                "id": "b23AjeRBXSU",
+                "id": "zOhH8cp93lE",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -204,7 +84,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "Звери — «Районы-кварталы»",
               "video": {
-                "id": "Ezfv3J0jsnY",
+                "id": "CqZJ1aT1eYY",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -226,7 +106,7 @@
               "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
               "answer": "Время и Стекло — «Имя 505»",
               "video": {
-                "id": "n3Go8ub9a1k",
+                "id": "BLQqRGSyT4M",
                 "start": 0,
                 "end": 0,
                 "cover": "full"
@@ -456,90 +336,114 @@
           ]
         },
         {
-          "name": "Прочитай вывеску",
+          "name": "Абсурдные таблички: что не так?",
           "questions": [
             {
               "price": 100,
-              "text": "Что написано на вывеске? (это не про людоеда)",
-              "answer": "«Готовая еда»",
-              "image": "signs/gotovaya_eda.jpg"
+              "text": "Что абсурдного в этом предмете?",
+              "answer": "Знак «Курить запрещено» — прямо на пепельнице",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nosmokingtray.jpg?width=960"
             },
             {
               "price": 200,
-              "text": "Что написано на вывеске?",
-              "answer": "«Парикмахерская»",
-              "image": "signs/parikmaher.jpg"
+              "text": "Табличка «Осторожно, …». Что с ней не так?",
+              "answer": "Написано «Осторожно, кошка» (Beware of Cat), а нарисована овчарка",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beware_of_cat.jpg?width=960"
             },
             {
               "price": 300,
-              "text": "Что написано на вывеске?",
-              "answer": "«Аптека» (зеркально)",
-              "image": "signs/apteka.jpg"
+              "text": "Табличка в летнем лесу: «Ski Only In Winter». Что она разрешает?",
+              "answer": "Кататься на лыжах только зимой — летом на лыжах нельзя 🙂",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sign_prohibiting_skiing_in_the_summer.jpg?width=960"
             },
             {
               "price": 400,
-              "text": "Что написано на вывеске?",
-              "answer": "«Продукты» (читать столбиками)",
-              "image": "signs/produkty.jpg"
+              "text": "Что написали вандалы на стене?",
+              "answer": "«Sorry about your wall» — «Извините за вашу стену»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paradox.jpg?width=960"
             },
             {
               "price": 500,
-              "text": "Что написано на вывеске? Двух букв не хватает.",
-              "answer": "«Стоматология» (М и О отвалились)",
-              "image": "signs/stomatologiya.jpg"
+              "text": "Что абсурдного в этой табличке?",
+              "answer": "«Убедитесь, что ворота закрыты, прежде чем пройти» — висит на закрытых воротах",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_366_39_More_signs_of_confusion_%2824611613520%29.jpg?width=960"
             },
             {
               "price": 600,
-              "text": "Что написано на вывеске?",
-              "answer": "«Шиномонтаж»",
-              "image": "signs/shinomontazh.jpg"
+              "text": "Что написано на листке, приклеенном к табличке?",
+              "answer": "«This sign is no longer in use» — «Эта табличка больше не используется»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A_contradiction_in_terms%5E_-_geograph.org.uk_-_527952.jpg?width=960"
+            },
+            {
+              "price": 700,
+              "text": "Сколько времени показывают уличные часы?",
+              "answer": "00:80 — восемьдесят минут, такого времени не бывает",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/00h80min%21.jpg?width=960"
+            },
+            {
+              "price": 800,
+              "text": "Кому разрешён проход по этой табличке?",
+              "answer": "«Ducks and staff only» — только уткам и персоналу",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ducks_and_staff_only_%28sign%29_%2814191923469%29.jpg?width=960"
+            },
+            {
+              "price": 900,
+              "text": "Парковка только для Citroën. А что будет с остальными машинами?",
+              "answer": "«All others will be crushed» — их раздавят",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Citro%C3%ABn_Parking_Only%2C_all_others_will_be_crushed_%28Dr%C3%B4me%2C_mai_2022%29.jpg?width=960"
+            },
+            {
+              "price": 1000,
+              "text": "В каком случае нужно закрыть эти ворота?",
+              "answer": "«In case of zombie outbreak» — в случае зомби-апокалипсиса",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Close_Gate_in_Case_of_Zombie_Outbreak.jpg?width=960"
             }
           ]
         },
         {
-          "name": "Прочитай вывеску: шрифты",
+          "name": "Найди ошибку на вывеске",
           "questions": [
             {
               "price": 100,
-              "text": "Что написано на вывеске?",
-              "answer": "«Цветы»",
-              "image": "signs/cvety.jpg"
+              "text": "Табличка у реки «Используйте реку на свой риск». Найдите ошибку",
+              "answer": "NO LIFEGAURD — надо LIFEGUARD (спасатель): перепутаны U и A",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ichetucknee_Springs_State_Park_misspelled_sign.jpg?width=960"
             },
             {
               "price": 200,
-              "text": "Что написано на вывеске?",
-              "answer": "«Шаурма»",
-              "image": "signs/shaurma.jpg"
+              "text": "Магазин охранных систем. Найдите ошибку на вывеске",
+              "answer": "«Buglar Alarms» — надо Burglar (сигнализация от грабителей); без R — «сигнализация от горниста»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Buglar_Alarms_-_geograph.org.uk_-_2017674.jpg?width=960"
             },
             {
               "price": 300,
-              "text": "Что написано на вывеске?",
-              "answer": "«Мясо, рыба»",
-              "image": "signs/myaso_ryba.jpg"
+              "text": "Прочитайте указатели в магазине сверху вниз подряд. Что получилось?",
+              "answer": "«Kids lift men» — «Дети поднимают мужчин» (а это отделы: детский, лифт, мужской)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kids_Lift_Men_%2822619102077%29.jpg?width=960"
             },
             {
               "price": 400,
-              "text": "Что написано на вывеске?",
-              "answer": "«Пельменная»",
-              "image": "signs/pelmennaya.jpg"
+              "text": "Предупреждение у термальных источников «Врата ада». Что грозит тем, кто бросает в бассейны мусор и камни?",
+              "answer": "Их попросят достать всё обратно — из кипящего источника",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/An_amusing_warning._Hell%27s_Gate%2C_Tikitere%2C_New_Zealand_%282010-07-09%29_%22WARNING_-_PERSONS_WHO_THROW_LITTER_OR_STONES_INTO_THE_THERMAL_POOLS_MAY_BE_ASKED_TO_RETRIEVE_THEM_-_MANAGEMENT_HELL%27S_GATE%22.jpg?width=960"
             },
             {
               "price": 500,
-              "text": "Что написано на вывеске?",
-              "answer": "«Хозяйственные товары»",
-              "image": "signs/hoztovary.jpg"
+              "text": "Табличка на трёх языках. Что на самом деле значит «Horse Expend place»?",
+              "answer": "Место выдачи лошадей (по-голландски Paarden Uitdeelplaats); дословный перевод вышел «место расходования лошадей»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dunglish.jpg?width=960"
             },
             {
               "price": 600,
-              "text": "Что написано на вывеске?",
-              "answer": "«Кафе-бар»",
-              "image": "signs/kafe_bar.jpg"
+              "text": "Плакат «Спасите мир» на немецком. Сколько ошибок в «RETET DIE WELD»?",
+              "answer": "Две: правильно RETTET DIE WELT — не хватает одной T, и D вместо T",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimastreik_Potsdam_14.02.2025_12.jpg?width=960"
             },
             {
               "price": 700,
-              "text": "Настоящая вывеска в Казахстане. Как называется магазин?",
-              "answer": "«Спутник»",
-              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BA%D1%81%D1%83%D0%B9%D0%B5%D0%BA%2C_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD_%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%2C_%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B0_%282%29.jpg?width=960"
+              "text": "Объявление: «Апострофы у bicycle’s будут удалены». В чём шутка?",
+              "answer": "Само слово написано с лишним апострофом (bicycle’s вместо bicycles) — объявление требует удалить ошибку, которую само содержит",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Postrophe_Rules_-_Bicycle%27s_%28sic%29_Will_Be_Removed_%285598101411%29.jpg?width=960"
             }
           ]
         },
@@ -575,6 +479,409 @@
               "text": "«KEEP OFF. The person concerned only» («только для обеспокоенного человека»). Что это значит?",
               "answer": "«Посторонним вход воспрещён, только для персонала»",
               "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Engrish_Example.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хиты 2000-х (мир)",
+          "questions": [
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "O-Zone — «Dragostea Din Tei» («Нума-нума»)",
+              "video": {
+                "id": "3xx0s147Xj4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Lady Gaga — «Poker Face»",
+              "video": {
+                "id": "u9ARYzXyp08",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "The Black Eyed Peas — «I Gotta Feeling»",
+              "video": {
+                "id": "ipii7KbbJLY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Linkin Park — «In the End»",
+              "video": {
+                "id": "eVTXPUF4Oz4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "OutKast — «Hey Ya!»",
+              "video": {
+                "id": "RqIRp4QE-1k",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 500
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Beyoncé feat. Jay-Z — «Crazy in Love»",
+              "video": {
+                "id": "Fza-mF31CuQ",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 600
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "The Killers — «Mr. Brightside»",
+              "video": {
+                "id": "j8tZs6G_h7U",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 700
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Eminem — «Without Me»",
+              "video": {
+                "id": "N9KSvSBfFYA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 800
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хиты 2000-х (СНГ)",
+          "questions": [
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Би-2 — «Полковнику никто не пишет»",
+              "video": {
+                "id": "1u7WN2zBEDc",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "ВИА Гра — «Попытка №5»",
+              "video": {
+                "id": "eNWfAvwxiCE",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Бумбокс — «Вахтёрам»",
+              "video": {
+                "id": "tnZPDs9qepA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Потап и Настя — «Не пара»",
+              "video": {
+                "id": "N2i0xvcFUZ0",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Дима Билан — «Невозможное возможно»",
+              "video": {
+                "id": "zcoGTd6I1PM",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 500
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Банд’Эрос — «Коламбия Пикчерз не представляет»",
+              "video": {
+                "id": "z2AmjZbEWgE",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 600
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Винтаж — «Ева»",
+              "video": {
+                "id": "MjLmxN7XdSA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 700
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Serebro — «Song #1»",
+              "video": {
+                "id": "o_hZqbl-RIk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 800
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хиты 90-х (мир)",
+          "questions": [
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Los del Río — «Macarena»",
+              "video": {
+                "id": "2zvd1JQ0EKY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Aqua — «Barbie Girl»",
+              "video": {
+                "id": "htQJxJ0YWoI",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Nirvana — «Smells Like Teen Spirit»",
+              "video": {
+                "id": "69Wqhhun5_o",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Spice Girls — «Wannabe»",
+              "video": {
+                "id": "fw-QRyQcFH8",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Britney Spears — «…Baby One More Time»",
+              "video": {
+                "id": "nbmVTIYkbOo",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 500
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Coolio — «Gangsta’s Paradise»",
+              "video": {
+                "id": "fPO76Jlnz6c",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 600
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Eiffel 65 — «Blue (Da Ba Dee)»",
+              "video": {
+                "id": "zA52uNzx7Y4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 700
+            },
+            {
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Haddaway — «What Is Love»",
+              "video": {
+                "id": "OFNrN_6Ta5I",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              },
+              "price": 800
+            }
+          ]
+        },
+        {
+          "name": "Угадай логотип: бренды и машины",
+          "questions": [
+            {
+              "text": "Чей это логотип?",
+              "answer": "Apple",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Apple_logo_black.svg?width=600",
+              "price": 100
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "McDonald’s",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/McDonald%27s_Golden_Arches.svg?width=600",
+              "price": 200
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Nike",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_NIKE.svg?width=600",
+              "price": 300
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Mercedes-Benz",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Logo.svg?width=600",
+              "price": 400
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Volkswagen",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volkswagen_logo_2019.svg?width=600",
+              "price": 500
+            },
+            {
+              "text": "Чей это символ?",
+              "answer": "Олимпийские игры",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympic_rings_without_rims.svg?width=600",
+              "price": 600
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Mitsubishi",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitsubishi_logo.svg?width=600",
+              "price": 700
+            }
+          ]
+        },
+        {
+          "name": "Угадай логотип: приложения",
+          "questions": [
+            {
+              "text": "Чей это логотип?",
+              "answer": "Facebook",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Facebook_f_logo_%282019%29.svg?width=600",
+              "price": 100
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "YouTube",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/YouTube_full-color_icon_%282017%29.svg?width=600",
+              "price": 200
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "WhatsApp",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp.svg?width=600",
+              "price": 300
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Instagram",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_logo_2016.svg?width=600",
+              "price": 400
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Telegram",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Telegram_logo.svg?width=600",
+              "price": 500
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Windows",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Windows_logo_-_2012.svg?width=600",
+              "price": 600
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Google Chrome",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Google_Chrome_icon_%28February_2022%29.svg?width=600",
+              "price": 700
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Twitter (сейчас X)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_of_Twitter.svg?width=600",
+              "price": 800
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Spotify",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Spotify_icon.svg?width=600",
+              "price": 900
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Android",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Android_robot.svg?width=600",
+              "price": 1000
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Firefox",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Firefox_logo%2C_2019.svg?width=600",
+              "price": 1100
+            },
+            {
+              "text": "Чей это логотип?",
+              "answer": "Википедия",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wikipedia-logo-v2.svg?width=600",
+              "price": 1200
             }
           ]
         }
