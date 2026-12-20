@@ -23,7 +23,7 @@
 Кадры мемов — автоматические стоп-кадры YouTube (i.ytimg.com) из роликов:
 - https://www.youtube.com/watch?v=8-daMyeA8RE — ЭТО ФИАСКО БРАТАН! Instagram @shiba_stiv приколы смешные моменты мемы
 - https://www.youtube.com/watch?v=v7lqKB1Zzio — Мем  Вы кто такие Я вас не звал, идите най / без матов / Мемы / приколы / я вас не звал
-- https://www.youtube.com/watch?v=m9DR5QExtyY — Это мой гриб!! (оригинал)
+- https://www.youtube.com/watch?v=TFx0ptL16lU — Это мой гриб!! (оригинал)
 - https://www.youtube.com/watch?v=RtX25mDbxzM — Ля ты крыса
 - https://www.youtube.com/watch?v=urJzYzX3mjc — Ватафак Мазафака, он яйцами п*знулся
 - https://www.youtube.com/watch?v=UFUtDdgEYwk — Ты кто такой,давай до свидания!(Ti kto takoy,davay dosvidaniya!)
@@ -54,3 +54,17 @@
 - https://commons.wikimedia.org/wiki/File:Darby_style_spreader_bar.jpg
 
 Мем «Дом нах*й не могу» (`media/memes/dom.jpg`, `dom.mp4`) — ролик прислал ведущий; обрезан по центру и сжат.
+
+Мемы по кадру 3 и «классика +100500» (кадры i.ytimg.com по ссылке):
+- https://www.youtube.com/watch?v=ik8I9YtPqhY — «Да ладно?!» (Якубович)
+- https://www.youtube.com/watch?v=xlOjWHWzSYM — «Если я ношу кандибобер на голове, это не значит, что я женщина лёгкого поведения»
+- https://www.youtube.com/watch?v=aMGa4993ohc — «Дирижабль, ага!»
+- https://www.youtube.com/watch?v=bpqsxOFb3us — «Повар спрашивает повара… Моя главная профессия — повар!»
+- https://www.youtube.com/watch?v=nacKeCcKXXM — «Здравствуйте, у вас есть пирожки с мясом?… Я хочу беляш!»
+- https://www.youtube.com/watch?v=fTJx2G1bdlk — «Ну чё, народ, погнали на**й!»
+- https://www.youtube.com/watch?v=HcfHBgUTn7I — «Ну нахер!» («Очень страшное кино 2»)
+- https://www.youtube.com/watch?v=ZnYX_vsqBQg — «Тагил!»
+- https://www.youtube.com/watch?v=nwmJUxIc_3o — «В стекло не попади!»
+- https://www.youtube.com/watch?v=NBRaDDPqcRQ — «Честный мальчик» — тот, что тоже хотел шоколадку
+- https://www.youtube.com/watch?v=cMIHLzuJ4Wg — «Салат меня бесит, а чай вкусный» (Никита Литвинков)
+- https://www.youtube.com/watch?v=WgZ8Y3YQavc — Пьяный сторож встречает губернатора Приморья
