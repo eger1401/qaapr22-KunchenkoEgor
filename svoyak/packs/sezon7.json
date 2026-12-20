@@ -1,0 +1,584 @@
+{
+  "title": "Сезон 7 — гимны, музыка, приколы, вывески",
+  "fresh": true,
+  "rounds": [
+    {
+      "name": "Первый раунд",
+      "themes": [
+        {
+          "name": "Гимн страны по первым нотам",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Украина",
+              "video": {
+                "id": "3t2SpQVRses",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "США",
+              "video": {
+                "id": "w5x_9KEogM8",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Франция («Марсельеза»)",
+              "video": {
+                "id": "5g4fhqCSdLQ",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Великобритания («God Save the King»)",
+              "video": {
+                "id": "TNeyM639Ouo",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Германия",
+              "video": {
+                "id": "ADMBnmgN2aQ",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Гимны: посложнее",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Италия",
+              "video": {
+                "id": "kqAP9c2hJ6k",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Япония («Кими га ё»)",
+              "video": {
+                "id": "teeOavr7yLg",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Испания (у гимна нет слов!)",
+              "video": {
+                "id": "mjrrVrmdK0M",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Бразилия",
+              "video": {
+                "id": "dxLEvDig9Do",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Чей это гимн? Ведущий: включите 3–5 секунд.",
+              "answer": "Вьетнам",
+              "video": {
+                "id": "WbP7pxJgc-Y",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хиты 2010-х по вступлению",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "PSY — «Gangnam Style»",
+              "video": {
+                "id": "9bZkp7q19f0",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Luis Fonsi feat. Daddy Yankee — «Despacito»",
+              "video": {
+                "id": "kJQP7kiw5Fk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Ed Sheeran — «Shape of You»",
+              "video": {
+                "id": "JGwWNGJdvx8",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Mark Ronson feat. Bruno Mars — «Uptown Funk»",
+              "video": {
+                "id": "7Ya2U8XN_Zw",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "The Weeknd — «Blinding Lights»",
+              "video": {
+                "id": "fHI8X4OXluQ",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: хиты СНГ по вступлению 2",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "t.A.T.u. — «Нас не догонят»",
+              "video": {
+                "id": "b23AjeRBXSU",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Звери — «Районы-кварталы»",
+              "video": {
+                "id": "Ezfv3J0jsnY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Верка Сердючка — «Dancing Lasha Tumbai»",
+              "video": {
+                "id": "fQX6qmLNamM",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Время и Стекло — «Имя 505»",
+              "video": {
+                "id": "n3Go8ub9a1k",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Угадайте песню по вступлению. Ведущий: 1, 3, 5 секунд…",
+              "answer": "Океан Ельзи — «Обійми»",
+              "video": {
+                "id": "--Wokwe4-i0",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: назови фильм по саундтреку",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Из какого фильма эта музыка? Ведущий: 3–5 секунд.",
+              "answer": "«Титаник» (Селин Дион — «My Heart Will Go On»)",
+              "video": {
+                "id": "F2RnxZnubCM",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Из какого фильма эта музыка? Ведущий: 3–5 секунд.",
+              "answer": "«Пираты Карибского моря»",
+              "video": {
+                "id": "dFBBKfw59kA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Из какого фильма эта музыка? Ведущий: 3–5 секунд.",
+              "answer": "«Звёздные войны»",
+              "video": {
+                "id": "_D0ZQPqeJkk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Из какого фильма эта музыка? Ведущий: 3–5 секунд.",
+              "answer": "«Гарри Поттер» (тема Букли)",
+              "video": {
+                "id": "7gswtbX8G7Q",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Из какого фильма эта музыка? Ведущий: 3–5 секунд.",
+              "answer": "«Миссия невыполнима»",
+              "video": {
+                "id": "XAYhNHhxN0A",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Музыка: заставка мультика",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Из какого мультика эта заставка? Ведущий: 3–5 секунд.",
+              "answer": "«Губка Боб Квадратные Штаны»",
+              "video": {
+                "id": "mHx9fAAcVAk",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 200,
+              "text": "Из какого мультика эта заставка? Ведущий: 3–5 секунд.",
+              "answer": "«Смешарики»",
+              "video": {
+                "id": "6T3wiF-SHfY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 300,
+              "text": "Из какого мультика эта заставка? Ведущий: 3–5 секунд.",
+              "answer": "«Чип и Дейл спешат на помощь»",
+              "video": {
+                "id": "dInPNLoaaB4",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 400,
+              "text": "Из какого мультика эта заставка? Ведущий: 3–5 секунд.",
+              "answer": "«Утиные истории»",
+              "video": {
+                "id": "kamhYmPVdVA",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            },
+            {
+              "price": 500,
+              "text": "Из какого мультика эта заставка? Ведущий: 3–5 секунд.",
+              "answer": "«Покемон»",
+              "video": {
+                "id": "MyCnrWd7vVY",
+                "start": 0,
+                "end": 0,
+                "cover": "full"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Приколы: хитрые загадки",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что можно приготовить, но нельзя съесть?",
+              "answer": "Уроки"
+            },
+            {
+              "price": 200,
+              "text": "Сколько месяцев в году имеют 28 дней?",
+              "answer": "Все 12"
+            },
+            {
+              "price": 300,
+              "text": "Что станет больше, если поставить его вверх ногами?",
+              "answer": "Цифра 6 (станет 9)"
+            },
+            {
+              "price": 400,
+              "text": "Чем больше из неё берёшь, тем больше она становится. Что это?",
+              "answer": "Яма"
+            },
+            {
+              "price": 500,
+              "text": "Электричка едет на север, ветер дует на юг. Куда летит дым?",
+              "answer": "Никуда — у электрички нет дыма"
+            }
+          ]
+        },
+        {
+          "name": "Приколы: продолжи слоган из рекламы",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Продолжите: «Не тормози — …»",
+              "answer": "«…сникерсни!» (Snickers)"
+            },
+            {
+              "price": 200,
+              "text": "Продолжите: «Сделай паузу — …»",
+              "answer": "«…скушай Twix»"
+            },
+            {
+              "price": 300,
+              "text": "Продолжите: «Иногда лучше жевать, …»",
+              "answer": "«…чем говорить»"
+            },
+            {
+              "price": 400,
+              "text": "Продолжите: «Tefal, ты всегда …»",
+              "answer": "«…думаешь о нас»"
+            },
+            {
+              "price": 500,
+              "text": "Какой бренд: «Ведь я этого достойна»?",
+              "answer": "L’Oréal"
+            }
+          ]
+        },
+        {
+          "name": "Приколы: странные законы",
+          "questions": [
+            {
+              "price": 100,
+              "text": "В этой стране запрещено продавать жвачку. Что за страна?",
+              "answer": "Сингапур"
+            },
+            {
+              "price": 200,
+              "text": "В этой стране нельзя завести одну морскую свинку — только пару, чтобы ей не было одиноко.",
+              "answer": "Швейцария"
+            },
+            {
+              "price": 300,
+              "text": "В этом городе запрещено кормить голубей на главной площади Сан-Марко.",
+              "answer": "Венеция"
+            },
+            {
+              "price": 400,
+              "text": "В этой стране штрафуют, если у вас кончился бензин на автобане.",
+              "answer": "Германия"
+            },
+            {
+              "price": 500,
+              "text": "В этой стране по закону «метабо» взрослым от 40 до 74 лет каждый год измеряют талию.",
+              "answer": "Япония"
+            }
+          ]
+        },
+        {
+          "name": "Прочитай вывеску",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что написано на вывеске? (это не про людоеда)",
+              "answer": "«Готовая еда»",
+              "image": "signs/gotovaya_eda.jpg"
+            },
+            {
+              "price": 200,
+              "text": "Что написано на вывеске?",
+              "answer": "«Парикмахерская»",
+              "image": "signs/parikmaher.jpg"
+            },
+            {
+              "price": 300,
+              "text": "Что написано на вывеске?",
+              "answer": "«Аптека» (зеркально)",
+              "image": "signs/apteka.jpg"
+            },
+            {
+              "price": 400,
+              "text": "Что написано на вывеске?",
+              "answer": "«Продукты» (читать столбиками)",
+              "image": "signs/produkty.jpg"
+            },
+            {
+              "price": 500,
+              "text": "Что написано на вывеске? Двух букв не хватает.",
+              "answer": "«Стоматология» (М и О отвалились)",
+              "image": "signs/stomatologiya.jpg"
+            },
+            {
+              "price": 600,
+              "text": "Что написано на вывеске?",
+              "answer": "«Шиномонтаж»",
+              "image": "signs/shinomontazh.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Прочитай вывеску: шрифты",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Что написано на вывеске?",
+              "answer": "«Цветы»",
+              "image": "signs/cvety.jpg"
+            },
+            {
+              "price": 200,
+              "text": "Что написано на вывеске?",
+              "answer": "«Шаурма»",
+              "image": "signs/shaurma.jpg"
+            },
+            {
+              "price": 300,
+              "text": "Что написано на вывеске?",
+              "answer": "«Мясо, рыба»",
+              "image": "signs/myaso_ryba.jpg"
+            },
+            {
+              "price": 400,
+              "text": "Что написано на вывеске?",
+              "answer": "«Пельменная»",
+              "image": "signs/pelmennaya.jpg"
+            },
+            {
+              "price": 500,
+              "text": "Что написано на вывеске?",
+              "answer": "«Хозяйственные товары»",
+              "image": "signs/hoztovary.jpg"
+            },
+            {
+              "price": 600,
+              "text": "Что написано на вывеске?",
+              "answer": "«Кафе-бар»",
+              "image": "signs/kafe_bar.jpg"
+            },
+            {
+              "price": 700,
+              "text": "Настоящая вывеска в Казахстане. Как называется магазин?",
+              "answer": "«Спутник»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D0%BA%D1%81%D1%83%D0%B9%D0%B5%D0%BA%2C_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD_%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%2C_%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B0_%282%29.jpg?width=960"
+            }
+          ]
+        },
+        {
+          "name": "Кривой перевод на табличках",
+          "questions": [
+            {
+              "price": 100,
+              "text": "Меню: «Grilled German with sauerkraut» — «жареный немец с квашеной капустой». Что на самом деле подают?",
+              "answer": "Жареную немецкую колбаску (сосиску) с капустой",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Engrish_grilled_german.jpg?width=960"
+            },
+            {
+              "price": 200,
+              "text": "Табличка у туалета: «Go straight on public» («идите прямо на публике»). Что хотели сказать?",
+              "answer": "«Общественный туалет — прямо»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinglish-GoStraightOnPublic.JPG?width=960"
+            },
+            {
+              "price": 300,
+              "text": "Меню: «Squid in (greed.red) curry sauce» — кальмар в «жадном» соусе. Какое слово перепутали?",
+              "answer": "Green — зелёный (карри зелёное или красное)",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chinglish_1_%284263575686%29.jpg?width=960"
+            },
+            {
+              "price": 400,
+              "text": "Японская винодельня: «go up stairs, don’t you?» («поднимаешься же, да?»). Что хотели сказать?",
+              "answer": "«Пожалуйста, поднимитесь наверх»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Example_of_Engrish_on_sign_in_winery_near_Iwamizawa%2C_Japan.jpg?width=960"
+            },
+            {
+              "price": 500,
+              "text": "«KEEP OFF. The person concerned only» («только для обеспокоенного человека»). Что это значит?",
+              "answer": "«Посторонним вход воспрещён, только для персонала»",
+              "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Engrish_Example.jpg?width=960"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

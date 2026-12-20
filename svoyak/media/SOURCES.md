@@ -75,3 +75,43 @@
 - https://www.youtube.com/watch?v=pxrqirsC-Zo — «Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)
 - https://www.youtube.com/watch?v=whcZzvTycEI — «Сокиабле!» — папа учит сына английскому («Хата на тата»)
 - https://www.youtube.com/watch?v=3dspRH8e8dw — «Москва, бам! Батя в здании!» (Усик)
+
+Сезон 7 (`sezon7.json`):
+- Вывески `media/signs/*.jpg` нарисованы скриптом `tools/build-signs.py` (шрифты Google Fonts, OFL).
+- https://commons.wikimedia.org/wiki/File:%D0%90%D0%BA%D1%81%D1%83%D0%B9%D0%B5%D0%BA%2C_%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD_%D0%A1%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA%2C_%D0%B2%D1%8B%D0%B2%D0%B5%D1%81%D0%BA%D0%B0_%282%29.jpg
+- https://commons.wikimedia.org/wiki/File:Engrish_grilled_german.jpg
+- https://commons.wikimedia.org/wiki/File:Chinglish-GoStraightOnPublic.JPG
+- https://commons.wikimedia.org/wiki/File:Chinglish_1_%284263575686%29.jpg
+- https://commons.wikimedia.org/wiki/File:Example_of_Engrish_on_sign_in_winery_near_Iwamizawa%2C_Japan.jpg
+- https://commons.wikimedia.org/wiki/File:Engrish_Example.jpg
+- Гимны, песни, саундтреки и заставки — YouTube-плеер по ссылке:
+  - https://www.youtube.com/watch?v=3t2SpQVRses — Украина
+  - https://www.youtube.com/watch?v=w5x_9KEogM8 — США
+  - https://www.youtube.com/watch?v=5g4fhqCSdLQ — Франция («Марсельеза»)
+  - https://www.youtube.com/watch?v=TNeyM639Ouo — Великобритания («God Save the King»)
+  - https://www.youtube.com/watch?v=ADMBnmgN2aQ — Германия
+  - https://www.youtube.com/watch?v=kqAP9c2hJ6k — Италия
+  - https://www.youtube.com/watch?v=teeOavr7yLg — Япония («Кими га ё»)
+  - https://www.youtube.com/watch?v=mjrrVrmdK0M — Испания (у гимна нет слов!)
+  - https://www.youtube.com/watch?v=dxLEvDig9Do — Бразилия
+  - https://www.youtube.com/watch?v=WbP7pxJgc-Y — Вьетнам
+  - https://www.youtube.com/watch?v=9bZkp7q19f0 — PSY — «Gangnam Style»
+  - https://www.youtube.com/watch?v=kJQP7kiw5Fk — Luis Fonsi feat. Daddy Yankee — «Despacito»
+  - https://www.youtube.com/watch?v=JGwWNGJdvx8 — Ed Sheeran — «Shape of You»
+  - https://www.youtube.com/watch?v=7Ya2U8XN_Zw — Mark Ronson feat. Bruno Mars — «Uptown Funk»
+  - https://www.youtube.com/watch?v=fHI8X4OXluQ — The Weeknd — «Blinding Lights»
+  - https://www.youtube.com/watch?v=b23AjeRBXSU — t.A.T.u. — «Нас не догонят»
+  - https://www.youtube.com/watch?v=Ezfv3J0jsnY — Звери — «Районы-кварталы»
+  - https://www.youtube.com/watch?v=fQX6qmLNamM — Верка Сердючка — «Dancing Lasha Tumbai»
+  - https://www.youtube.com/watch?v=n3Go8ub9a1k — Время и Стекло — «Имя 505»
+  - https://www.youtube.com/watch?v=--Wokwe4-i0 — Океан Ельзи — «Обійми»
+  - https://www.youtube.com/watch?v=F2RnxZnubCM — «Титаник» (Селин Дион — «My Heart Will Go On»)
+  - https://www.youtube.com/watch?v=dFBBKfw59kA — «Пираты Карибского моря»
+  - https://www.youtube.com/watch?v=_D0ZQPqeJkk — «Звёздные войны»
+  - https://www.youtube.com/watch?v=7gswtbX8G7Q — «Гарри Поттер» (тема Букли)
+  - https://www.youtube.com/watch?v=XAYhNHhxN0A — «Миссия невыполнима»
+  - https://www.youtube.com/watch?v=mHx9fAAcVAk — «Губка Боб Квадратные Штаны»
+  - https://www.youtube.com/watch?v=6T3wiF-SHfY — «Смешарики»
+  - https://www.youtube.com/watch?v=dInPNLoaaB4 — «Чип и Дейл спешат на помощь»
+  - https://www.youtube.com/watch?v=kamhYmPVdVA — «Утиные истории»
+  - https://www.youtube.com/watch?v=MyCnrWd7vVY — «Покемон»
