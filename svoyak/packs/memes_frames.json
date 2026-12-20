@@ -237,19 +237,6 @@
                 "after": true
               },
               "price": 600
-            },
-            {
-              "text": "Угадайте мем по кадру: какая там фраза?",
-              "answer": "«Ну чё, народ, погнали на**й!»",
-              "image": "https://i.ytimg.com/vi/fTJx2G1bdlk/hq2.jpg",
-              "imageFallback": "https://i.ytimg.com/vi/fTJx2G1bdlk/2.jpg",
-              "video": {
-                "id": "fTJx2G1bdlk",
-                "start": 0,
-                "end": 0,
-                "after": true
-              },
-              "price": 700
             }
           ]
         },
@@ -359,6 +346,76 @@
                 "after": true
               },
               "price": 800
+            }
+          ]
+        },
+        {
+          "name": "Мем по кадру 4",
+          "questions": [
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«I am feel, I am very feel» (Усик)",
+              "image": "https://i.ytimg.com/vi/wEFBvYRFfw4/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/wEFBvYRFfw4/2.jpg",
+              "video": {
+                "id": "wEFBvYRFfw4",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 100
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)",
+              "image": "https://i.ytimg.com/vi/pxrqirsC-Zo/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/pxrqirsC-Zo/2.jpg",
+              "video": {
+                "id": "pxrqirsC-Zo",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 200
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Сокиабле!» — папа учит сына английскому («Хата на тата»)",
+              "image": "https://i.ytimg.com/vi/whcZzvTycEI/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/whcZzvTycEI/2.jpg",
+              "video": {
+                "id": "whcZzvTycEI",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 300
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Москва, бам! Батя в здании!» (Усик)",
+              "image": "https://i.ytimg.com/vi/3dspRH8e8dw/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/3dspRH8e8dw/2.jpg",
+              "video": {
+                "id": "3dspRH8e8dw",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 400
+            },
+            {
+              "text": "Угадайте мем по кадру: какая там фраза?",
+              "answer": "«Ну чё, народ, погнали на**й!»",
+              "image": "https://i.ytimg.com/vi/fTJx2G1bdlk/hq2.jpg",
+              "imageFallback": "https://i.ytimg.com/vi/fTJx2G1bdlk/2.jpg",
+              "video": {
+                "id": "fTJx2G1bdlk",
+                "start": 0,
+                "end": 0,
+                "after": true
+              },
+              "price": 500
             }
           ]
         }

@@ -71,3 +71,7 @@
 - https://www.youtube.com/watch?v=FDN-9148FPs — «Я тоже хочу шоколадку!»
 - https://www.youtube.com/watch?v=P5EG9A26tL8 — «Меня сначала закрыли, потом шарик не дали! Никакого праздника!»
 - https://www.youtube.com/watch?v=1_7wr0CrIA8 — «Я когда вырасту, хочу спиться и умереть от пьянки»
+- https://www.youtube.com/watch?v=wEFBvYRFfw4 — «I am feel, I am very feel» (Усик)
+- https://www.youtube.com/watch?v=pxrqirsC-Zo — «Правильно. Правильно, бл*ть» (Сталин, «Утомлённые солнцем 2»)
+- https://www.youtube.com/watch?v=whcZzvTycEI — «Сокиабле!» — папа учит сына английскому («Хата на тата»)
+- https://www.youtube.com/watch?v=3dspRH8e8dw — «Москва, бам! Батя в здании!» (Усик)
