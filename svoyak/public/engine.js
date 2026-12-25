@@ -109,6 +109,8 @@
   const MIX_FILE = '@random';
   const MIX18_FILE = '@random18';
   const ADULT_QUOTA = 5;
+  const normKey = (x) => String(x).toLowerCase().replace(/[^a-zа-яёіїєґ0-9]/gi, '');
+  const finalKey = (f) => 'finalq:' + normKey(f.text).slice(0, 90); // сыгранный финал запоминаем по самому вопросу
   // history — уже сыгранные темы (их id); пока есть несыгранные, повторов нет
   // opts.adult — сколько тем брать из взрослых пакетов ("adult": true) в первую очередь
   function buildMix(packs, history = [], opts = {}) {
@@ -184,16 +186,21 @@
         })),
       });
     }
-    // финал: до 20 тем на выбор, сначала те, что ещё не играли
+    // финал: до 20 тем на выбор, сначала те, что ещё не играли; одинаковый вопрос из разных пакетов — один
     const seenF = new Set();
     const finals = [];
     const hasPool = packs.some((p) => p.finals && p.finals.length);
     packs.forEach((p) => (hasPool ? p.finals || [] : [p.final]).forEach((f) => { // есть пул финалов — берём только из него
-      if (f && f.text && f.theme && !seenF.has(f.theme)) { seenF.add(f.theme); finals.push(f); }
+      if (!f || !f.text || !f.theme) return;
+      const k = finalKey(f);
+      if (!seenF.has(k)) { seenF.add(k); finals.push(f); }
     }));
-    const freshF = shuffled(finals.filter((f) => !used.has('final:' + f.theme)));
-    const oldF = shuffled(finals.filter((f) => used.has('final:' + f.theme)));
-    mix.finals = freshF.concat(oldF).slice(0, 20).map((f) => ({ theme: f.theme, text: f.text, answer: f.answer }));
+    const playedF = (f) => used.has(finalKey(f)) || used.has('final:' + f.theme);
+    const freshF = shuffled(finals.filter((f) => !playedF(f)));
+    const oldF = shuffled(finals.filter(playedF));
+    const finalNames = new Set(); // в списке на выбор — без одинаковых названий тем
+    mix.finals = freshF.concat(oldF).filter((f) => !finalNames.has(f.theme) && finalNames.add(f.theme)).slice(0, 20)
+      .map((f) => ({ theme: f.theme, text: f.text, answer: f.answer }));
     if (mix.finals.length === 1) mix.final = mix.finals[0];
     return validatePack(JSON.parse(JSON.stringify(mix)));
   }
@@ -382,7 +389,7 @@
       const left = options.map((_, k) => k).filter((k) => !game.final.removed.includes(k));
       if (left.length === 1) {
         game.pack.final = options[left[0]];
-        game.themeHistory = (game.themeHistory || []).concat('final:' + game.pack.final.theme);
+        game.themeHistory = (game.themeHistory || []).concat(finalKey(game.pack.final));
         game.phase = 'final-bets';
         log(`Финал: осталась тема «${game.pack.final.theme}»`);
       }
@@ -399,7 +406,7 @@
           const history = game.themeHistory || [];
           const pack = buildMix(mixPacks, history, { adult: game.pack.adult ? ADULT_QUOTA : 0, custom: game.custom || [] });
           game.pack = pack;
-          game.themeHistory = pack.historyReset ? pack.ids.slice() : history.concat(pack.ids);
+          game.themeHistory = pack.historyReset ? history.filter((h) => /^finalq?:/.test(h)).concat(pack.ids) : history.concat(pack.ids); // сыгранные финалы не забываем
           game.bonus = makeBonuses(pack);
           game.used = {};
           game.final = { bets: {}, answers: {}, judged: {} };
@@ -620,6 +627,7 @@
           return;
         }
         game.phase = 'final-bets';
+        game.themeHistory = (game.themeHistory || []).concat(finalKey(game.pack.final));
         log(`Финал: ${game.pack.final.theme || ''}`);
       },
       removeFinal({ index }) {
