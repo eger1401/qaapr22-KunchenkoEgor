@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Свояк — ведущий</title>
 <link rel="stylesheet" href="style.css">
+<link rel="preload" as="script" href="client.js">
+<link rel="preload" as="script" href="vendor/paho-mqtt-min.js">
+<link rel="preload" as="script" href="online.js">
+<link rel="preload" as="script" href="engine.js">
+<link rel="preload" as="script" href="vendor/qrcode.js">
 <style>
   .answering-name { font-family: var(--display); font-size: 28px; color: var(--buzz); text-align: center; }
   .status { text-align: center; font-weight: 600; padding: 10px; border-radius: 10px; background: var(--bg); }
@@ -283,6 +288,8 @@ function render() {
         if (!nb.dataset.sure) { nb.dataset.sure = '1'; nb.textContent = 'Точно? Игрокам нужен будет новый код'; return; }
         S.transport() && S.transport().newRoom && S.transport().newRoom();
       };
+      const sh = el.querySelector('#shareLink');
+      if (sh) sh.onclick = () => navigator.share({ title: 'Свояк', text: `Заходи в игру! Код комнаты ${st.online.code}`, url: st.online.play }).catch(() => {});
       const cp = el.querySelector('#copyLink');
       if (cp) cp.onclick = () => navigator.clipboard.writeText(st.online.play).then(() => S.toast('Ссылка скопирована'), () => S.toast('Не удалось скопировать'));
     });
@@ -326,9 +333,11 @@ function onlineInfoHtml() {
   return `<div style="display:grid;gap:10px">
     <div class="q-head"><span>Код комнаты</span><span class="price" style="font-size:32px;letter-spacing:.12em">${e(o.code)}</span></div>
     <div class="muted" style="font-size:14px">${o.connected ? `Комната открыта (серверов связи: ${e(o.servers)}). Ребята сканируют QR или открывают ссылку.` : 'Открываем комнату… нужен интернет.'}</div>
-    <div id="qr" style="background:#fff;border-radius:12px;padding:8px;width:min(220px,100%);margin:0 auto"></div>
+    <div id="qr" style="background:#fff;border-radius:12px;padding:10px;width:min(300px,100%);margin:0 auto"></div>
     <div class="urls"><code>${e(o.play)}</code></div>
+    ${navigator.share ? '<button class="btn gold" id="shareLink" type="button">Поделиться ссылкой (Telegram, WhatsApp…)</button>' : ''}
     <button class="btn" id="copyLink" type="button">Скопировать ссылку для игроков</button>
+    <div class="muted" style="font-size:13px">Не сканируется QR? Отправьте ссылку в чат или пусть игрок откроет её без кода и введёт код комнаты <b>${e(o.code)}</b>.</div>
     ${cast ? '<div class="muted">PIN скрыт, пока идёт трансляция</div>' : `
       <div class="muted" style="font-size:14px">Большой экран: <code style="font-size:13px">${e(o.screen)}</code></div>
       <div class="muted" style="font-size:14px">PIN для второго пульта и шпаргалки: <b>${e(st.pin)}</b></div>

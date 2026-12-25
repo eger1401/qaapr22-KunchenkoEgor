@@ -57,9 +57,8 @@ const S = (() => {
     const st = (s) => { offset = s.now - Date.now(); onState(s); };
     const status = (on, msg) => onStatus && onStatus(on, msg);
     const local = params.role === 'host' && !room();
-    const ready = loadScript('vendor/paho-mqtt-min.js')
-      .then(() => loadScript('online.js'))
-      .then(() => (local ? loadScript('engine.js') : null))
+    // скрипты качаются параллельно (раньше — по очереди, это лишние секунды на медленном интернете)
+    const ready = Promise.all([loadScript('vendor/paho-mqtt-min.js'), loadScript('online.js'), local ? loadScript('engine.js') : null])
       .then(() => {
         transport = local
           ? SvoyakOnline.startHost({ onState: st, onStatus: status, store })
@@ -282,7 +281,7 @@ const S = (() => {
     return s ? `<div class="special"><span class="tag">${s.label}</span><span>${s.rule}</span></div>` : '';
   }
 
-  const VERSION = '40 · без вывесок, финалы без повторов';
+  const VERSION = '41 · быстрее загрузка, кнопка «Поделиться»';
   // сетка тем финала; clickable — можно убирать
   function finalGridHtml(fs, clickable) {
     return '<div class="fgrid">' + fs.options.map((o) => (clickable && !o.removed
